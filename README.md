@@ -7,8 +7,8 @@ The companion app's source lives in the book repo (`companion-app/`); `app/` her
 | Page | File | Reached from |
 |---|---|---|
 | Welcome | `index.html` | the book's back cover, search |
-| TA Corner | `ta-corner.html` | QR codes in the book |
-| Navigators' Lounge | `navigators-lounge.html` | QR codes in the book |
+| Forecastle (was TA Corner) | `ta-corner.html` | barcodes in the book |
+| Navigators' Lounge | `navigators-lounge.html` | barcodes in the book |
 | Chart Room (subscribers) | `chart-room.html` | QR codes, menu |
 | The Author | `author.html` | menu |
 | Companion app (phone barcode scanner) | `app/` | `?r=<id>` QR links, redirected from the home page |
