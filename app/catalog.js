@@ -164,4 +164,10 @@ window.DA_RESOURCES = [
     blurb: "The card game built from the Annex A deck. Link coming soon.",
     url: "",
   },
+  {
+    id: "c04-fc-when-a-generous-expert-speaks-st", code: "0402", part: "I", where: "Chapter 4 · Swap the Matrix",
+    title: "Forecastle: When a Generous Expert Speaks, Stop Talking", kind: "page",
+    blurb: "Gauthier Vasseur, teaching assistant, in the Forecastle.",
+    page: "ta-corner.html#ch04-when-a-generous-expert-speaks-st",
+  },
 ];
