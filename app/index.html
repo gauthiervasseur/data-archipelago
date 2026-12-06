@@ -405,7 +405,9 @@
   // a code that points to a part of a page on the site: go straight there
   function sail(res, isNew) {
     toast((isNew ? "New island! " : "") + "Sailing to " + res.title + "…");
-    setTimeout(() => { location.href = new URL(res.page, location.href).href; }, isNew ? 900 : 400);
+    // pages belong to the book website (baseUrl), not to the app's own folder
+    const site = (window.DA_CONFIG && DA_CONFIG.baseUrl) || new URL("../", location.href).href;
+    setTimeout(() => { location.href = new URL(res.page, site).href; }, isNew ? 900 : 400);
   }
   function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2800); }
 

@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION after changing any file, so phones pick up the update. */
-const VERSION = "da-companion-3";
+const VERSION = "da-companion-4";
 const SHELL = ["./", "index.html", "catalog.js", "vendor/zxing.min.js", "manifest.webmanifest", "app-icon.svg", "app-icon-192.png", "app-icon-512.png", "app-icon-180.png", "icons/case-study.svg", "icons/opinion.svg", "icons/practitioner.svg", "icons/research.svg", "icons/story.svg", "figures/archipelago.svg", "figures/arsenal.svg", "figures/book-voyage-v04.svg", "figures/dp-dial-en.svg", "figures/fair-cubes.svg", "figures/fortresses-to-archipelago.svg", "figures/kk-four-quadrants.svg", "figures/kk-matrix-swaps.svg", "figures/north-star-v04.svg", "figures/sv-dial.svg", "figures/tactical-two-as.svg", "figures/vortex.svg"];
 
 self.addEventListener("install", e => {

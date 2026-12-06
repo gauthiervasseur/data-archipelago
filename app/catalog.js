@@ -14,7 +14,7 @@
  *   kind    figure | page | artifact | game | video | story | research | case | opinion | practitioner
  *   blurb   one or two sentences
  *   figure  optional: an image in figures/ shown on the card
- *   page    optional: a part of a page on the site, e.g. "chapter-1.html#vortex".
+ *   page    optional: a part of a page on the book website (relative to baseUrl), e.g. "ta-corner.html#ch03".
  *           The scan then goes straight to that spot instead of showing a card.
  *   url     optional: an outside link (video, artifact) behind the card's "Open" button
  *

@@ -17,7 +17,7 @@ It is a PWA (Progressive Web App): no App Store or Play Store. Readers open the 
 | `codes/` | Print-ready barcodes for every catalog entry, and a test sheet (`codes/index.html`). |
 | `tools/code-maker.html` | **The barcode maker** (open it in your browser on the Mac). |
 | `tools/make-codes.mjs` | Remakes all of `codes/` from the catalog: `node tools/make-codes.mjs`. |
-| `tools/publish.sh` | Puts the app online: `sh tools/publish.sh "what changed"`. |
+| `tools/publish.sh` | Puts the app online in `app/` of the site repo, leaving the website untouched: `sh tools/publish.sh "what changed"`. |
 
 ## Make a barcode
 
@@ -35,6 +35,6 @@ Because a barcode only holds a number, the site address is not printed in the bo
 
 ## Host it
 
-The camera needs a secure (https) address. Any static host works: GitHub Pages, Netlify, Cloudflare Pages, or your own site. `tools/publish.sh` uploads everything except `tools/`.
+The camera needs a secure (https) address. Any static host works: GitHub Pages, Netlify, Cloudflare Pages, or your own site. `tools/publish.sh` puts the app in the `app/` folder of the public repo (served at https://data-archipelago.com/app/) and never touches the book website at the root.
 
 Test locally on a computer: `python3 -m http.server 8765` in this folder, then open http://127.0.0.1:8765 (the camera works on localhost). To test on a phone, use the hosted https address.
