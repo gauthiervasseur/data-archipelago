@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 150" width="336" height="150" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="ISWEAR: Ideate, Structure, Word, Edit, Approve, Render, with an example provenance mark">
+<title>ISWEAR: Ideate, Structure, Word, Edit, Approve, Render, with an example provenance mark</title>
+<path d="M11,32 A22,22 0 0 1 54.1,25.9" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M11,34 A22,22 0 0 0 55,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<path d="M49.5,25 L60.5,25 L55,33.5Z" fill="#041e42"/>
+<text x="33" y="40" font-size="21" font-weight="800" fill="#ff9100" text-anchor="middle">I</text>
+<text x="33" y="70" font-size="6.8" font-weight="800" fill="#b85c00" text-anchor="middle" letter-spacing=".3">IDEATE</text>
+<path d="M65,32 A22,22 0 0 1 108.1,25.9" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M65,34 A22,22 0 0 0 109,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<path d="M103.5,25 L114.5,25 L109,33.5Z" fill="#041e42"/>
+<text x="87" y="40" font-size="21" font-weight="800" fill="#041e42" text-anchor="middle">S</text>
+<text x="87" y="70" font-size="6.8" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">STRUCTURE</text>
+<path d="M119,32 A22,22 0 0 1 162.1,25.9" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M119,34 A22,22 0 0 0 163,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<path d="M157.5,25 L168.5,25 L163,33.5Z" fill="#041e42"/>
+<text x="141" y="40" font-size="21" font-weight="800" fill="#041e42" text-anchor="middle">W</text>
+<text x="141" y="70" font-size="6.8" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">WORD</text>
+<path d="M173,32 A22,22 0 0 1 216.1,25.9" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M173,34 A22,22 0 0 0 217,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<path d="M211.5,25 L222.5,25 L217,33.5Z" fill="#041e42"/>
+<text x="195" y="40" font-size="21" font-weight="800" fill="#041e42" text-anchor="middle">E</text>
+<text x="195" y="70" font-size="6.8" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">EDIT</text>
+<path d="M227,32 A22,22 0 0 1 270.1,25.9" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M227,34 A22,22 0 0 0 271,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<path d="M265.5,25 L276.5,25 L271,33.5Z" fill="#041e42"/>
+<text x="249" y="40" font-size="21" font-weight="800" fill="#ff9100" text-anchor="middle">A</text>
+<text x="249" y="70" font-size="6.8" font-weight="800" fill="#b85c00" text-anchor="middle" letter-spacing=".3">APPROVE</text>
+<path d="M281,32 A22,22 0 0 1 325.0,32.0" fill="none" stroke="#041e42" stroke-width="3.6"/><path d="M281,34 A22,22 0 0 0 325,34" fill="none" stroke="#ff9100" stroke-width="3.6"/>
+<text x="303" y="40" font-size="21" font-weight="800" fill="#041e42" text-anchor="middle">R</text>
+<text x="303" y="70" font-size="6.8" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">RENDER</text>
+<rect x="4" y="82" width="328" height="64" rx="9" fill="#fff3e6" stroke="#edcba5"/>
+<text x="14" y="97" font-size="7.5" font-weight="800" fill="#5b6b80" text-anchor="start" letter-spacing=".7">PROVENANCE  H·H·H·A·H·H</text>
+<circle cx="22" cy="114" r="8" fill="#041e42"/>
+<text x="22" y="117.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">I</text>
+<circle cx="43" cy="114" r="8" fill="#041e42"/>
+<text x="43" y="117.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">S</text>
+<circle cx="64" cy="114" r="8" fill="#041e42"/>
+<text x="64" y="117.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">W</text>
+<circle cx="85" cy="114" r="7.2" fill="#fff" stroke="#ff9100" stroke-width="1.7"/>
+<text x="85" y="117.5" font-size="8.5" font-weight="800" fill="#b85c00" text-anchor="middle">E</text>
+<circle cx="106" cy="114" r="8" fill="#041e42"/>
+<text x="106" y="117.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">A</text>
+<circle cx="127" cy="114" r="8" fill="#041e42"/>
+<text x="127" y="117.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">R</text>
+<text x="150" y="118" font-size="11" font-weight="800" fill="#b85c00" text-anchor="start">EDITED BY AI</text>
+<text x="14" y="138" font-size="7.8" font-weight="500" fill="#041e42" text-anchor="start">Filled: a human did it. Hollow: AI did. Signed by the author.</text>
+</svg>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Archipelago · Chart Room</title>
+<meta name="description" content="Subscriber area: game-changing solutions, demos and setup guides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Data Archipelago, home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0b2d5c"/><path d="M7 20c2-5 7-6 9-3s5 2 6-1 5-1 5 3-4 6-10 5-12-1-10-4z" fill="#ff9100"/><circle cx="11" cy="11" r="2.4" fill="#ffb24d"/><circle cx="25" cy="10" r="1.6" fill="#ffb24d"/><path d="M11 11 Q18 6 25 10" fill="none" stroke="#cfdfee" stroke-width="1.2" stroke-dasharray="2 2"/></svg>
+      Data Archipelago
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="ta-corner.html">TA Corner</a></li>
+      <li><a href="navigators-lounge.html">Navigators' Lounge</a></li>
+      <li><a href="chart-room.html" aria-current="page" class="lock">Chart Room</a></li>
+      <li><a href="author.html">The Author</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero hero-small on-dark">
+  <div class="wrap">
+    <span class="kicker">Subscribers only</span>
+    <h1>The Chart Room</h1>
+    <p class="lede">Where the navigators keep the detailed charts. The game-changing solutions from Part IV, with live demos and step-by-step guides to set them up in your own organization.</p>
+  </div>
+</section>
+
+<section class="sea">
+  <div class="wrap login-shell">
+    <div>
+      <span class="kicker">What's inside</span>
+      <h2>Recipes you can reproduce</h2>
+      <div class="figure flush" style="margin-bottom:24px"><img src="assets/img/game-changers.svg" alt="Which ARSENAL families each game changer assembles"></div>
+      <ul class="ticks">
+        <li><strong>Let the machine write the code</strong>: prompts, templates and a starter project.</li>
+        <li><strong>Think and ask better</strong> with a probabilistic sparring partner.</li>
+        <li><strong>Artifacts, not decks</strong>: ready-to-use templates and style sheets.</li>
+        <li><strong>Rapidly coded applications</strong>: demos and the code behind them.</li>
+        <li><strong>Repositories, not drives</strong>: a step-by-step setup guide.</li>
+        <li><strong>Local models</strong>: what to install, and what to expect.</li>
+        <li><strong>Agents</strong>: worked demos with the dial in hand.</li>
+      </ul>
+    </div>
+
+    <div class="card white">
+      <span class="kicker">Sign in</span>
+      <h2>Welcome back aboard</h2>
+      <form class="form" id="login-form" autocomplete="on">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn ink" type="submit">Enter the Chart Room</button>
+        <p class="small" style="margin-top:16px">No account yet? <a href="#subscribe">Subscribe</a> · <a href="#">Forgot your password?</a></p>
+        <div class="form-msg" id="login-msg" role="status">Subscriber access opens with the book's launch. Thank you for your patience!</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Subscribe</span>
+      <h2>Get your chart</h2>
+      <p>Subscriptions open with the book's launch. Readers of the book will find their access details inside.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Placeholder: no real authentication yet. Replace with the hosting provider's sign-in.
+  document.getElementById("login-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("login-msg").classList.add("show");
+  });
+</script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Gauthier Vasseur · <em>Data Archipelago</em></div>
+    <nav aria-label="Footer">
+      <a href="index.html">Welcome</a>
+      <a href="ta-corner.html">TA Corner</a>
+      <a href="navigators-lounge.html">Navigators' Lounge</a>
+      <a href="chart-room.html">Chart Room</a>
+      <a href="author.html">The Author</a>
+      <a href="app/">Companion app</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

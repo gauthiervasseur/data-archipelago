@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Archipelago · Companion</title>
+<meta name="description" content="The companion to the Data Archipelago book: scan the barcodes in the margins.">
+<meta name="theme-color" content="#041e42">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Archipelago">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #041e42; --navy-2: #0a2b5a; --orange: #ff9100; --orange-d: #b85c00;
+    --light-o: #ffb24d; --peach: #ffd9a8; --pale-o: #ffe3c2; --cream: #fff3e6; --cream-s: #edcba5;
+    --grey: #5b6b80; --grey-l: #c9d1db; --sky: #eef4fa; --wave: #cfdfee;
+    --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--navy); }
+  body {
+    font-family: Montserrat, "Helvetica Neue", Arial, sans-serif; color: var(--navy);
+    -webkit-font-smoothing: antialiased; min-height: 100dvh;
+  }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; padding: 0; }
+  .app { max-width: 520px; margin: 0 auto; min-height: 100dvh; background: var(--sky); position: relative; overflow-x: hidden; }
+
+  /* ---------- hero: the night sea of the cover ---------- */
+  .hero { position: relative; height: calc(330px + var(--safe-t)); background: var(--navy); color: #fff; overflow: hidden; }
+  .hero #heroArt { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero-text { position: absolute; left: 22px; right: 22px; bottom: 50px; }
+  .kicker { font-size: 11px; font-weight: 800; letter-spacing: 2.2px; text-transform: uppercase; color: var(--orange-d); }
+  .hero .kicker { color: var(--light-o); }
+  .hero h1 { margin: 6px 0 8px; font-size: 34px; line-height: 1; font-weight: 800; letter-spacing: .5px; }
+  .hero p { margin: 0; max-width: 300px; font-size: 13.5px; line-height: 1.45; font-weight: 500; color: #c7d3e3; }
+  .hero .shore { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 34px; }
+
+  /* ---------- scan button ---------- */
+  .scan-wrap { position: relative; margin: -28px 18px 0; z-index: 2; }
+  .scan-btn {
+    width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 18px; border-radius: 22px;
+    background: var(--orange); color: var(--navy); text-align: left;
+    box-shadow: 0 10px 26px rgba(184, 92, 0, .28), inset 0 -3px 0 rgba(4, 30, 66, .12);
+    transition: transform .12s ease;
+  }
+  .scan-btn:active { transform: scale(.98); }
+  .scan-ico { flex: 0 0 56px; height: 56px; border-radius: 16px; background: var(--navy); display: grid; place-items: center; }
+  .scan-btn b { display: block; font-size: 19px; font-weight: 800; }
+  .scan-btn span { display: block; font-size: 12.5px; font-weight: 600; opacity: .8; margin-top: 2px; }
+  .type-link { display: block; margin: 12px auto 0; font-size: 13px; font-weight: 600; color: var(--grey); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* ---------- logbook ---------- */
+  section { padding: 26px 18px 0; }
+  h2 { margin: 4px 0 2px; font-size: 21px; font-weight: 800; }
+  .muted { color: var(--grey); font-size: 13px; font-weight: 500; line-height: 1.45; margin: 4px 0 0; }
+  .route { margin: 14px 0 4px; background: #fff; border-radius: 16px; padding: 8px 6px 4px; border: 1px solid #dbe6f1; }
+  .route svg { display: block; width: 100%; height: auto; }
+  .list { display: grid; gap: 10px; margin-top: 16px; }
+  .card {
+    display: flex; gap: 14px; align-items: center; width: 100%; text-align: left;
+    background: var(--cream); border: 1.5px solid var(--cream-s); border-radius: 16px; padding: 12px 14px;
+    transition: transform .12s ease;
+  }
+  .card:active { transform: scale(.985); }
+  .card .ico { flex: 0 0 44px; height: 44px; border-radius: 12px; background: #fff; display: grid; place-items: center; border: 1px solid var(--cream-s); }
+  .card .ico img, .card .ico svg { width: 30px; height: 30px; }
+  .card .k { font-size: 9.5px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; color: var(--orange-d); }
+  .card .t { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .card.locked { background: #f4f7fb; border: 1.5px dashed var(--grey-l); }
+  .card.locked .ico { background: transparent; border: 1.5px dashed var(--grey-l); color: var(--grey); font-weight: 800; font-size: 18px; }
+  .card.locked .k { color: var(--grey); }
+  .card.locked .t { color: var(--grey); font-weight: 600; }
+  .chev { margin-left: auto; color: var(--cream-s); font-size: 22px; font-weight: 700; }
+  .empty { text-align: center; padding: 18px 10px 4px; }
+  .empty svg { width: 180px; height: auto; }
+  .toggle { margin: 18px auto 0; display: block; font-size: 13px; font-weight: 700; color: var(--navy); background: #fff; border: 1.5px solid #dbe6f1; border-radius: 99px; padding: 9px 16px; }
+  footer { padding: 34px 18px calc(28px + var(--safe-b)); text-align: center; font-size: 11.5px; color: var(--grey); font-weight: 500; }
+  footer button { font-size: 11.5px; color: var(--grey); text-decoration: underline; margin-top: 6px; }
+
+  /* ---------- scanner ---------- */
+  .scanner { position: fixed; inset: 0; z-index: 30; background: #000; display: none; }
+  .scanner.on { display: block; }
+  .scanner video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .scanner .frame { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .scan-top { position: absolute; top: calc(14px + var(--safe-t)); left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; color: #fff; }
+  .round { width: 44px; height: 44px; border-radius: 50%; background: rgba(4, 30, 66, .65); display: grid; place-items: center; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  .scan-title { font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--light-o); }
+  .scan-bottom { position: absolute; left: 20px; right: 20px; bottom: calc(26px + var(--safe-b)); text-align: center; color: #fff; }
+  .scan-bottom p { margin: 0 0 14px; font-size: 15px; font-weight: 600; text-shadow: 0 1px 6px rgba(0, 0, 0, .5); }
+  .pill-btn { display: inline-block; padding: 12px 20px; border-radius: 99px; background: rgba(255, 255, 255, .95); color: var(--navy); font-weight: 700; font-size: 14px; }
+  .scan-line { position: absolute; left: 0; right: 0; height: 2px; background: var(--orange); box-shadow: 0 0 12px var(--orange); border-radius: 2px; animation: sweep 2.2s ease-in-out infinite; }
+  @keyframes sweep { 0%, 100% { top: 6%; opacity: .2; } 50% { top: 94%; opacity: 1; } }
+  .scan-err { position: absolute; inset: 0; display: none; place-items: center; padding: 30px; background: var(--navy); color: #fff; text-align: center; }
+  .scan-err.on { display: grid; }
+  .scan-err h3 { font-size: 20px; margin: 14px 0 8px; }
+  .scan-err p { color: #c7d3e3; font-size: 14px; line-height: 1.5; margin: 0 0 20px; }
+
+  /* ---------- bottom sheets ---------- */
+  .veil { position: fixed; inset: 0; z-index: 40; background: rgba(4, 30, 66, .55); opacity: 0; pointer-events: none; transition: opacity .25s; }
+  .veil.on { opacity: 1; pointer-events: auto; }
+  .sheet {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; max-width: 520px; margin: 0 auto;
+    background: #fff; border-radius: 26px 26px 0 0; padding: 10px 20px calc(22px + var(--safe-b));
+    max-height: 92dvh; overflow-y: auto; transform: translateY(105%); transition: transform .32s cubic-bezier(.2, .8, .2, 1);
+  }
+  .sheet.on { transform: none; }
+  .grab { width: 42px; height: 5px; border-radius: 9px; background: var(--grey-l); margin: 0 auto 14px; }
+  .sheet h2 { font-size: 24px; line-height: 1.15; margin: 6px 0 10px; }
+  .tag { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; padding: 5px 10px 5px 6px; border-radius: 99px; background: var(--cream); border: 1px solid var(--cream-s); color: var(--orange-d); }
+  .tag img, .tag svg { width: 18px; height: 18px; }
+  .new-badge { display: none; margin-left: 6px; font-size: 11px; font-weight: 800; letter-spacing: .6px; padding: 5px 10px; border-radius: 99px; background: var(--orange); color: var(--navy); animation: pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+  .new-badge.on { display: inline-block; }
+  @keyframes pop { from { transform: scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+  .fig { margin: 16px 0 4px; background: var(--sky); border-radius: 16px; padding: 10px; border: 1px solid #dbe6f1; }
+  .fig img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .blurb { font-size: 15px; line-height: 1.55; font-weight: 500; color: #233a5c; margin: 14px 0 18px; }
+  .actions { display: grid; gap: 10px; }
+  .btn { display: block; width: 100%; text-align: center; padding: 15px; border-radius: 16px; font-weight: 800; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: var(--orange); color: var(--navy); }
+  .btn.ghost { background: var(--sky); color: var(--navy); }
+  .soon { font-size: 13px; color: var(--grey); background: #f4f7fb; border-radius: 12px; padding: 10px 12px; margin: 0 0 12px; font-weight: 500; }
+  .field { width: 100%; font: inherit; font-size: 18px; font-weight: 700; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--wave); color: var(--navy); background: var(--sky); margin: 12px 0; text-transform: lowercase; }
+  .field:focus { outline: none; border-color: var(--orange); }
+
+  .toast { position: fixed; left: 50%; bottom: calc(24px + var(--safe-b)); transform: translate(-50%, 150%); z-index: 60; background: var(--navy); color: #fff; padding: 12px 18px; border-radius: 14px; font-size: 14px; font-weight: 600; transition: transform .3s, opacity .3s; max-width: 90vw; opacity: 0; pointer-events: none; }
+  .toast.on { transform: translate(-50%, 0); opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="hero">
+    <svg id="heroArt" viewBox="0 0 390 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="hero-text">
+      <div class="kicker">The book's companion</div>
+      <h1>DATA<br>ARCHIPELAGO</h1>
+      <p>Scan the codes in the margins. Each one lands you on an island.</p>
+    </div>
+    <svg class="shore" viewBox="0 0 390 34" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,20 C60,6 120,30 195,18 C270,6 330,28 390,14 V34 H0Z" fill="#eef4fa"/>
+    </svg>
+  </header>
+
+  <div class="scan-wrap">
+    <button class="scan-btn" id="scanBtn">
+      <div class="scan-ico">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke-linecap="round" stroke-width="3">
+          <path d="M3,11 V6 a3,3 0 0 1 3,-3 H11 M23,3 H28 a3,3 0 0 1 3,3 V11 M31,23 V28 a3,3 0 0 1 -3,3 H23 M11,31 H6 a3,3 0 0 1 -3,-3 V23" stroke="#ff9100"/>
+          <rect x="9" y="9" width="6" height="6" rx="1" fill="#fff"/><rect x="19" y="9" width="6" height="6" rx="1" fill="#fff"/>
+          <rect x="9" y="19" width="6" height="6" rx="1" fill="#fff"/><rect x="20" y="20" width="4" height="4" rx="1" fill="#ffb24d"/>
+        </svg>
+      </div>
+      <div><b>Scan a code</b><span>Point your camera at a barcode in the book</span></div>
+    </button>
+    <button class="type-link" id="typeBtn">No camera? Type the code</button>
+  </div>
+
+  <section>
+    <div class="kicker">Your logbook</div>
+    <h2 id="logCount">0 islands discovered</h2>
+    <div class="route" id="route"></div>
+    <div class="list" id="list"></div>
+    <button class="toggle" id="toggleAll">Show the whole map</button>
+  </section>
+
+  <footer>
+    Data Archipelago · Companion<br>
+    Your logbook stays on this phone.<br>
+    <button id="resetBtn">Clear my logbook</button>
+  </footer>
+</div>
+
+<!-- scanner -->
+<div class="scanner" id="scanner" role="dialog" aria-label="Barcode scanner">
+  <video id="video" playsinline muted autoplay></video>
+  <svg class="frame" id="frame" aria-hidden="true"></svg>
+  <div class="scan-top">
+    <button class="round" id="closeScan" aria-label="Close scanner">
+      <svg width="18" height="18" viewBox="0 0 18 18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3,3 L15,15 M15,3 L3,15"/></svg>
+    </button>
+    <div class="scan-title">LOOKING FOR LAND</div>
+    <div style="width:44px"></div>
+  </div>
+  <div class="scan-bottom">
+    <p>Line up the barcode inside the frame</p>
+    <button class="pill-btn" id="typeFromScan">Type the code instead</button>
+  </div>
+  <div class="scan-err" id="scanErr">
+    <div>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="none" stroke="#ff9100" stroke-width="3"/><path d="M32,10 L39,32 L32,54 L25,32Z" fill="#fff"/><path d="M32,10 L39,32 L25,32Z" fill="#ff9100"/></svg>
+      <h3>The camera is not available</h3>
+      <p id="scanErrMsg">Allow camera access for this site in your phone's settings, or type the number printed under the barcode.</p>
+      <button class="pill-btn" id="typeFromErr">Type the code</button><br><br>
+      <button class="pill-btn" id="closeErr" style="background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)">Back</button>
+    </div>
+  </div>
+</div>
+
+<!-- sheets -->
+<div class="veil" id="veil"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+  <div class="grab"></div>
+  <div class="kicker" id="sWhere"></div>
+  <h2 id="sTitle"></h2>
+  <div><span class="tag" id="sTag"></span><span class="new-badge" id="sNew">NEW ISLAND</span></div>
+  <div class="fig" id="sFig"><img id="sImg" alt=""></div>
+  <p class="blurb" id="sBlurb"></p>
+  <div class="actions" id="sActions"></div>
+</div>
+<div class="sheet" id="typer" role="dialog" aria-modal="true" aria-labelledby="tTitle">
+  <div class="grab"></div>
+  <div class="kicker">Type the code</div>
+  <h2 id="tTitle">Which island?</h2>
+  <p class="muted">The number is printed under each barcode, next to the little compass, for example <b>0101</b>.</p>
+  <form id="typeForm" autocomplete="off">
+    <input class="field" id="typeInput" inputmode="text" autocapitalize="none" spellcheck="false" placeholder="0101" aria-label="Code">
+    <div class="actions">
+      <button class="btn primary" type="submit">Sail there</button>
+      <button class="btn ghost" type="button" id="typeCancel">Cancel</button>
+    </div>
+  </form>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="catalog.js"></script>
+<script>
+(() => {
+  const C = { navy: "#041e42", orange: "#ff9100", light: "#ffb24d", cream: "#fff3e6", creamS: "#edcba5", grey: "#5b6b80", greyL: "#c9d1db", wave: "#cfdfee" };
+  const RES = window.DA_RESOURCES || [], PARTS = window.DA_PARTS || [];
+  const byId = Object.fromEntries(RES.map(r => [r.id, r]));
+  const byCode = Object.fromEntries(RES.filter(r => r.code).map(r => [String(r.code).toLowerCase(), r]));
+  const $ = id => document.getElementById(id);
+  const KEY = "da-logbook-v1";
+
+  /* ---------------- seeded shapes (same recipe as the book's figures) ---------------- */
+  function rng(seed) { let a = seed * 9301 + 49297; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function blob(cx, cy, rx, ry, seed, n = 10, jit = .14) {
+    const r = rng(seed), p = [];
+    for (let i = 0; i < n; i++) { const t = 2 * Math.PI * i / n, k = 1 + (r() * 2 - 1) * jit; p.push([cx + rx * k * Math.cos(t), cy + ry * k * Math.sin(t)]); }
+    let d = `M${p[0][0].toFixed(1)},${p[0][1].toFixed(1)} `;
+    for (let i = 0; i < n; i++) {
+      const p0 = p[(i - 1 + n) % n], p1 = p[i], p2 = p[(i + 1) % n], p3 = p[(i + 2) % n];
+      d += `C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)} `;
+    }
+    return d + "Z";
+  }
+  function island(cx, cy, rx, ry, seed, active = true) {
+    let s = `<path d="${blob(cx, cy, rx * 1.14, ry * 1.2, seed)}" fill="${C.cream}" stroke="${C.creamS}" stroke-width="1.2"/>`;
+    if (active) s += `<path d="${blob(cx, cy, rx, ry, seed + 1)}" fill="${C.orange}"/><path d="${blob(cx - rx * .22, cy - ry * .22, rx * .42, ry * .38, seed + 2)}" fill="${C.light}"/>`;
+    return s;
+  }
+  function route(x1, y1, x2, y2, bend, col, op = .7, dash = "5 5", w = 1.5) {
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
+    return `<path d="M${x1},${y1} Q${(mx - dy / L * bend).toFixed(1)},${(my + dx / L * bend).toFixed(1)} ${x2},${y2}" fill="none" stroke="${col}" stroke-width="${w}" stroke-dasharray="${dash}" stroke-linecap="round" opacity="${op}"/>`;
+  }
+  const compass = (cx, cy, r) => { const k = r / 9; return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${C.orange}" stroke-width="${2 * k}"/><path d="M${cx},${cy - 7 * k} L${cx + 2.6 * k},${cy} L${cx},${cy + 7 * k} L${cx - 2.6 * k},${cy}Z" fill="${C.navy}"/><path d="M${cx},${cy - 7 * k} L${cx + 2.6 * k},${cy} L${cx - 2.6 * k},${cy}Z" fill="${C.orange}"/>`; };
+
+  /* ---------------- hero: islands on the night sea ---------------- */
+  function drawHero() {
+    const isl = [[300, 92, 46, 30, 11], [205, 50, 22, 15, 23], [352, 190, 26, 18, 37], [120, 108, 17, 12, 41], [250, 160, 13, 9, 53], [48, 58, 11, 8, 61]];
+    const r = rng(7); let s = `<defs>
+      <radialGradient id="glow"><stop offset="0" stop-color="#ff9100" stop-opacity=".45"/><stop offset="1" stop-color="#ff9100" stop-opacity="0"/></radialGradient>
+      <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2b5a"/><stop offset=".75" stop-color="#041e42"/></linearGradient></defs>
+      <rect width="390" height="330" fill="url(#deep)"/>`;
+    for (let i = 0; i < 26; i++) s += `<circle cx="${(r() * 390).toFixed(0)}" cy="${(r() * 150).toFixed(0)}" r="${(r() * .9 + .3).toFixed(1)}" fill="#fff" opacity="${(r() * .5 + .2).toFixed(2)}"/>`;
+    for (const [x, y, rx, ry] of isl) for (let k = 1; k <= 3; k++) s += `<ellipse cx="${x}" cy="${y}" rx="${rx * (1.2 + k * .38)}" ry="${ry * (1.2 + k * .38)}" fill="none" stroke="#fff" stroke-opacity="${.08 - k * .018}" stroke-width="1"/>`;
+    for (let i = 0; i < 14; i++) { const x = r() * 370, y = 30 + r() * 230; s += `<path d="M${x.toFixed(0)},${y.toFixed(0)} q5,-4 10,0 t10,0" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1.4" stroke-linecap="round"/>`; }
+    s += `<circle cx="300" cy="92" r="95" fill="url(#glow)"/>`;
+    s += route(300, 92, 205, 50, -14, C.light, .6) + route(300, 92, 352, 190, 18, C.light, .6) + route(205, 50, 120, 108, -10, C.light, .45)
+       + route(300, 92, 250, 160, 6, C.light, .5) + route(120, 108, 48, 58, 10, C.light, .3) + route(250, 160, 352, 190, -8, C.light, .35);
+    // the sparks of the cover, rising from the main island
+    for (const [x2, y2, b] of [[205, 50, -40], [352, 190, 40], [120, 108, -55]]) s += route(300, 92, x2, y2, b, C.light, .25, "0", 1);
+    isl.forEach(([x, y, rx, ry, seed]) => s += island(x, y, rx, ry, seed));
+    s += `<circle cx="300" cy="86" r="3" fill="#fff" opacity=".9"/>` + compass(40, 46 + 0, 13);
+    $("heroArt").innerHTML = s;
+  }
+
+  /* ---------------- kind icons (book insert icons + four in the same hand) ---------------- */
+  const INSERT = { story: "Story", research: "Research", case: "Case study", opinion: "Opinion", practitioner: "Practitioner voice" };
+  const FILE = { story: "story", research: "research", case: "case-study", opinion: "opinion", practitioner: "practitioner" };
+  const ST = `fill="none" stroke="${C.navy}" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"`;
+  const DRAWN = {
+    figure: ["Figure", `<rect x="7" y="12" width="50" height="40" rx="6" fill="#fff" ${ST}/><circle cx="42" cy="24" r="5" fill="${C.orange}"/><path d="M10,47 L25,30 L35,40 L41,35 L54,47" ${ST}/>`],
+    artifact: ["Interactive", `<rect x="6" y="10" width="52" height="44" rx="6" fill="#fff" ${ST}/><path d="M6,22 H58" ${ST}/><circle cx="13" cy="16" r="2" fill="${C.orange}"/><path d="M16,34 L22,40 L16,46 M28,46 H40" ${ST}/>`],
+    game: ["Game", `<rect x="14" y="6" width="36" height="52" rx="6" fill="#fff" ${ST}/><path d="M32,20 L41,32 L32,44 L23,32Z" fill="${C.orange}"/>`],
+    page: ["Part of a page", `<rect x="10" y="6" width="44" height="52" rx="5" fill="#fff" ${ST}/><path d="M18,18 H40 M18,40 H44 M18,48 H36" ${ST}/><rect x="15" y="25" width="34" height="8" rx="2" fill="${C.orange}"/>`],
+    video: ["Video", `<rect x="5" y="12" width="54" height="40" rx="8" fill="#fff" ${ST}/><path d="M27,23 L41,32 L27,41Z" fill="${C.orange}" stroke="${C.orange}" stroke-width="2" stroke-linejoin="round"/>`],
+  };
+  const kindLabel = k => (DRAWN[k] || [INSERT[k] || "Resource"])[0] || INSERT[k];
+  function kindIcon(k) {
+    if (FILE[k]) return `<img src="icons/${FILE[k]}.svg" alt="">`;
+    const d = DRAWN[k] || DRAWN.figure;
+    return `<svg viewBox="0 0 64 64" aria-hidden="true">${d[1]}</svg>`;
+  }
+
+  /* ---------------- logbook state ---------------- */
+  let log = {};
+  try { log = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { log = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) {} };
+  let showAll = false;
+
+  function drawRoute() {
+    const n = PARTS.length, W = 340, H = 74, x0 = 26, step = (W - 52) / (n - 1);
+    let s = "", pts = PARTS.map((p, i) => [x0 + i * step, 28 + (i % 2 ? -4 : 4)]);
+    for (let i = 0; i < n - 1; i++) s += route(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1], i % 2 ? 5 : -5, C.navy, .45, "3 4", 1.3);
+    PARTS.forEach((p, i) => {
+      const [x, y] = pts[i], tot = RES.filter(r => r.part === p.id).length, got = RES.filter(r => r.part === p.id && log[r.id]).length;
+      const on = got > 0;
+      s += island(x, y, 13, 10, 100 + i * 7, on);
+      if (!on) s += `<path d="${blob(x, y, 13, 10, 101 + i * 7)}" fill="none" stroke="${C.greyL}" stroke-width="1.2" stroke-dasharray="2 2.5"/>`;
+      s += `<text x="${x}" y="${y + 3.3}" text-anchor="middle" font-size="9" font-weight="800" fill="${on ? C.navy : C.grey}">${p.num}</text>`;
+      s += `<text x="${x}" y="58" text-anchor="middle" font-size="7.4" font-weight="700" fill="${on ? "#b85c00" : C.grey}" letter-spacing=".3">${esc((p.short || p.label).toUpperCase())}</text>`;
+      if (tot) s += `<text x="${x}" y="68" text-anchor="middle" font-size="7" font-weight="600" fill="${C.grey}">${got}/${tot}</text>`;
+    });
+    $("route").innerHTML = `<svg viewBox="0 0 ${W} ${H}" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="Your voyage through the parts of the book">${s}</svg>`;
+  }
+
+  function cardHTML(r, locked) {
+    const part = PARTS.find(p => p.id === r.part);
+    if (locked) return `<button class="card locked" data-id="${r.id}" data-locked="1"><div class="ico">?</div><div><div class="k">${esc(r.where)}</div><div class="t">An island to find</div></div></button>`;
+    return `<button class="card" data-id="${r.id}"><div class="ico">${kindIcon(r.kind)}</div><div><div class="k">${esc(r.where)}</div><div class="t">${esc(r.title)}</div></div><span class="chev">›</span></button>`;
+  }
+  const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function render() {
+    const found = RES.filter(r => log[r.id]);
+    $("logCount").textContent = `${found.length} of ${RES.length} islands discovered`;
+    drawRoute();
+    let html = "";
+    if (showAll) {
+      RES.forEach(r => html += cardHTML(r, !log[r.id]));
+    } else if (found.length) {
+      found.sort((a, b) => log[b.id] - log[a.id]).forEach(r => html += cardHTML(r, false));
+    } else {
+      html = `<div class="empty"><svg viewBox="0 0 180 90" aria-hidden="true">${island(60, 48, 26, 18, 5, false)}<path d="${blob(60, 48, 26, 18, 6)}" fill="none" stroke="${C.greyL}" stroke-width="1.4" stroke-dasharray="3 3"/>${route(88, 46, 132, 40, -10, C.navy, .5)}${island(140, 40, 15, 11, 9)}<path d="M20,78 q5,-4 10,0 t10,0 M120,74 q5,-4 10,0 t10,0" fill="none" stroke="${C.wave}" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <p class="muted">Your logbook is still blank.<br>The first code waits in the opening pages: scan it to land on your first island.</p></div>`;
+    }
+    $("list").innerHTML = html;
+    $("toggleAll").textContent = showAll ? "Show only my islands" : "Show the whole map";
+  }
+
+  /* ---------------- sheets ---------------- */
+  let openSheetEl = null;
+  function openSheet(el) { closeSheet(); openSheetEl = el; $("veil").classList.add("on"); el.classList.add("on"); }
+  function closeSheet() { if (openSheetEl) openSheetEl.classList.remove("on"); $("veil").classList.remove("on"); openSheetEl = null; }
+  $("veil").onclick = closeSheet;
+
+  function showResource(r, isNew) {
+    $("sWhere").textContent = r.where;
+    $("sTitle").textContent = r.title;
+    $("sTag").innerHTML = kindIcon(r.kind) + esc(kindLabel(r.kind));
+    $("sNew").classList.toggle("on", !!isNew);
+    if (r.figure) { $("sImg").src = r.figure; $("sImg").alt = r.blurb || r.title; $("sFig").style.display = ""; } else $("sFig").style.display = "none";
+    $("sBlurb").textContent = r.blurb || "";
+    let a = "";
+    if (r.url) a += `<a class="btn primary" href="${esc(r.url)}" target="_blank" rel="noopener">Open ${r.kind === "video" ? "the video" : r.kind === "game" ? "the game" : "the resource"}</a>`;
+    else if (r.kind !== "figure") a += `<div class="soon">This resource is being prepared. Come back soon: the island will still be in your logbook.</div>`;
+    a += `<button class="btn ghost" id="sBack">Back to the sea</button>`;
+    $("sActions").innerHTML = a;
+    $("sBack").onclick = closeSheet;
+    openSheet($("sheet"));
+  }
+
+  function showExternal(url) {
+    let host = url; try { host = new URL(url).host; } catch (e) {}
+    $("sWhere").textContent = "A code from outside the map";
+    $("sTitle").textContent = "This code leads off the archipelago";
+    $("sTag").innerHTML = kindIcon("artifact") + "Link";
+    $("sNew").classList.remove("on");
+    $("sFig").style.display = "none";
+    $("sBlurb").textContent = /^https?:/i.test(url) ? `It points to ${host}. Open it only if you trust where it goes.` : `It contains: “${url.slice(0, 160)}”`;
+    $("sActions").innerHTML = (/^https?:/i.test(url) ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">Open ${esc(host)}</a>` : "") + `<button class="btn ghost" id="sBack">Back to the sea</button>`;
+    $("sBack").onclick = closeSheet;
+    openSheet($("sheet"));
+  }
+
+  /* ---------------- what did we scan? ---------------- */
+  function resolve(raw) {
+    const text = String(raw || "").trim();
+    let id = null;
+    try { const u = new URL(text); id = u.searchParams.get("r") || (u.hash.match(/r=([\w-]+)/) || [])[1]; } catch (e) {}
+    if (!id) { const m = text.match(/^(?:DA[:\-\s]?)?([a-z0-9][\w-]{1,40})$/i); if (m) id = m[1]; }
+    id = id && id.toLowerCase();
+    return { text, id, res: id ? (byCode[id] || byId[id]) : null };
+  }
+  function land(raw) {
+    const { text, id, res } = resolve(raw);
+    if (res) {
+      const isNew = !log[res.id];
+      if (isNew) { log[res.id] = Date.now(); save(); render(); }
+      if (res.page) sail(res, isNew); else showResource(res, isNew);
+    } else if (/^https?:\/\//i.test(text) && !id) {
+      showExternal(text);
+    } else {
+      toast(id ? `No island called “${id}” on the map yet` : "That code is not on the map");
+    }
+  }
+  // a code that points to a part of a page on the site: go straight there
+  function sail(res, isNew) {
+    toast((isNew ? "New island! " : "") + "Sailing to " + res.title + "…");
+    setTimeout(() => { location.href = new URL(res.page, location.href).href; }, isNew ? 900 : 400);
+  }
+  function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2800); }
+
+  /* ---------------- scanner ---------------- */
+  let stream = null, detector = null, scanning = false, canvas = null, ctx = null, lastTry = 0;
+  function drawFrame() {
+    const w = innerWidth, h = innerHeight, s = Math.min(w * .86, 460), fh = s * .52, x = (w - s) / 2, y = (h - fh) / 2 - 30, c = 22, r = 16;
+    $("frame").setAttribute("viewBox", `0 0 ${w} ${h}`);
+    $("frame").innerHTML = `<defs><mask id="hole"><rect width="${w}" height="${h}" fill="#fff"/><rect x="${x}" y="${y}" width="${s}" height="${fh}" rx="${r}" fill="#000"/></mask></defs>
+      <rect width="${w}" height="${h}" fill="#041e42" opacity=".62" mask="url(#hole)"/>
+      <path d="M${x},${y + c + r} V${y + r} a${r},${r} 0 0 1 ${r},-${r} H${x + c + r} M${x + s - c - r},${y} H${x + s - r} a${r},${r} 0 0 1 ${r},${r} V${y + c + r} M${x + s},${y + fh - c - r} V${y + fh - r} a${r},${r} 0 0 1 -${r},${r} H${x + s - c - r} M${x + c + r},${y + fh} H${x + r} a${r},${r} 0 0 1 -${r},-${r} V${y + fh - c - r}" fill="none" stroke="#ff9100" stroke-width="5" stroke-linecap="round"/>
+      <foreignObject x="${x}" y="${y}" width="${s}" height="${fh}"><div xmlns="http://www.w3.org/1999/xhtml" style="position:relative;width:100%;height:100%"><div class="scan-line"></div></div></foreignObject>`;
+  }
+  async function startScan() {
+    $("scanner").classList.add("on"); $("scanErr").classList.remove("on"); drawFrame();
+    if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      return scanError("The camera only works when the companion is opened from a secure (https) address. You can still type the code.");
+    }
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1280 }, height: { ideal: 720 } } });
+      const v = $("video"); v.srcObject = stream; await v.play();
+      if (!detector && "BarcodeDetector" in window) {
+        try { const f = await BarcodeDetector.getSupportedFormats(); if (f.includes("code_128")) detector = new BarcodeDetector({ formats: ["code_128", "qr_code"].filter(x => f.includes(x)) }); } catch (e) {}
+      }
+      if (!detector) await loadZxing();
+      scanning = true; requestAnimationFrame(tick);
+    } catch (e) {
+      scanError(e && e.name === "NotAllowedError" ? "Camera access was refused. Allow it for this site in your phone's settings, or type the number printed under the barcode." : "No camera could be opened on this device. Type the number printed under the barcode instead.");
+    }
+  }
+  // iPhone (and any browser without a built-in barcode reader): ZXing, loaded only when needed
+  let zx = null;
+  function loadZxing() {
+    if (zx) return Promise.resolve();
+    return new Promise(ok => {
+      const done = () => {
+        const Z = window.ZXing; if (!Z) return ok();
+        const reader = new Z.MultiFormatReader();
+        reader.setHints(new Map([[Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.CODE_128, Z.BarcodeFormat.QR_CODE]], [Z.DecodeHintType.TRY_HARDER, true]]));
+        zx = { Z, reader }; ok();
+      };
+      if (window.ZXing) return done();
+      const sc = document.createElement("script"); sc.src = "vendor/zxing.min.js"; sc.onload = done; sc.onerror = () => ok(); document.head.appendChild(sc);
+    });
+  }
+  function zxRead(v) {
+    // the band in the middle of the picture, where the frame is, scaled down for speed
+    const vw = v.videoWidth, vh = v.videoHeight, cw = vw * .9, ch = Math.min(vh * .6, cw * .6), sx = (vw - cw) / 2, sy = (vh - ch) / 2;
+    const k = Math.min(1, 960 / cw), W = Math.round(cw * k), H = Math.round(ch * k);
+    if (!canvas) { canvas = document.createElement("canvas"); ctx = canvas.getContext("2d", { willReadFrequently: true }); }
+    canvas.width = W; canvas.height = H; ctx.drawImage(v, sx, sy, cw, ch, 0, 0, W, H);
+    const d = ctx.getImageData(0, 0, W, H).data, L = new Uint8ClampedArray(W * H);
+    for (let i = 0; i < L.length; i++) L[i] = (d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8;
+    const { Z, reader } = zx;
+    try { return reader.decode(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.RGBLuminanceSource(L, W, H)))).getText(); }
+    catch (e) { return null; } finally { reader.reset(); }
+  }
+  function scanError(msg) { $("scanErrMsg").textContent = msg; $("scanErr").classList.add("on"); }
+  function stopScan() {
+    scanning = false;
+    if (stream) stream.getTracks().forEach(t => t.stop());
+    stream = null; $("video").srcObject = null; $("scanner").classList.remove("on");
+  }
+  async function tick(now) {
+    if (!scanning) return;
+    const v = $("video");
+    if (now - lastTry > 180 && v.readyState >= 2 && v.videoWidth) {
+      lastTry = now;
+      let found = null;
+      try {
+        if (detector) { const codes = await detector.detect(v); if (codes.length) found = codes[0].rawValue; }
+        else if (zx) found = zxRead(v);
+      } catch (e) {}
+      if (found && scanning) { if (navigator.vibrate) navigator.vibrate(40); stopScan(); land(found); return; }
+    }
+    requestAnimationFrame(tick);
+  }
+
+  /* ---------------- type a code ---------------- */
+  function openTyper() { stopScan(); openSheet($("typer")); $("typeInput").value = ""; setTimeout(() => $("typeInput").focus(), 300); }
+  $("typeForm").onsubmit = e => { e.preventDefault(); const v = $("typeInput").value.trim(); if (!v) return; closeSheet(); $("typeInput").blur(); setTimeout(() => land(v), 250); };
+
+  /* ---------------- wiring ---------------- */
+  $("scanBtn").onclick = startScan;
+  $("closeScan").onclick = stopScan;
+  $("closeErr").onclick = stopScan;
+  $("typeBtn").onclick = openTyper; $("typeFromScan").onclick = openTyper; $("typeFromErr").onclick = openTyper;
+  $("typeCancel").onclick = closeSheet;
+  $("toggleAll").onclick = () => { showAll = !showAll; render(); };
+  $("list").onclick = e => {
+    const b = e.target.closest(".card"); if (!b) return;
+    const r = byId[b.dataset.id];
+    if (b.dataset.locked) toast(`Find its code in ${r.where.split(" · ")[0]}`); else if (r.page) sail(r, false); else showResource(r, false);
+  };
+  let armed = 0;
+  $("resetBtn").onclick = () => {
+    if (Date.now() - armed < 3000) { log = {}; save(); render(); toast("Logbook cleared"); $("resetBtn").textContent = "Clear my logbook"; armed = 0; }
+    else { armed = Date.now(); $("resetBtn").textContent = "Tap again to clear"; setTimeout(() => $("resetBtn").textContent = "Clear my logbook", 3000); }
+  };
+  addEventListener("resize", () => { if ($("scanner").classList.contains("on")) drawFrame(); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden && scanning) stopScan(); });
+  addEventListener("keydown", e => { if (e.key === "Escape") { stopScan(); closeSheet(); } });
+
+  drawHero(); render();
+
+  // A code scanned with the phone's own camera opens the companion with ?r=<id>
+  const q = new URLSearchParams(location.search).get("r");
+  if (q) { history.replaceState(null, "", location.pathname); setTimeout(() => land(q), 350); }
+
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
+</script>
+</body>
+</html>

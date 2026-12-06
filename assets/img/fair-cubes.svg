@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 156" width="336" height="156" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="FAIR data: Findable, Accessible, Interoperable, Reusable, the foundation under CSV, Markdown and JSON">
+<title>FAIR data: Findable, Accessible, Interoperable, Reusable, the foundation under CSV, Markdown and JSON</title>
+<text x="168.0" y="10" font-size="7.5" font-weight="800" fill="#5b6b80" text-anchor="middle" letter-spacing=".6">ANY DATA, PRODUCED, COLLECTED OR STORED</text>
+<polygon points="33.0,52 47.0,43.6 303.0,43.6 289.0,52" fill="#ffc06b"/><polygon points="289.0,52 303.0,43.6 303.0,107.6 289.0,116" fill="#d97a00"/>
+<rect x="33.0" y="52" width="64" height="64" fill="#ff9100" stroke="#d97a00" stroke-width="1.5"/>
+<text x="65.0" y="95.0" font-size="32" font-weight="800" fill="#fff" text-anchor="middle">F</text>
+<text x="65.0" y="130" font-size="7.3" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">FINDABLE</text>
+<text x="65.0" y="142" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">found by people</text>
+<text x="65.0" y="152" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">and by code</text>
+<rect x="97.0" y="52" width="64" height="64" fill="#ff9100" stroke="#d97a00" stroke-width="1.5"/>
+<path d="M111.0,43.6 L97.0,52" stroke="#d97a00" stroke-width="1.2"/>
+<text x="129.0" y="95.0" font-size="32" font-weight="800" fill="#fff" text-anchor="middle">A</text>
+<text x="129.0" y="130" font-size="7.3" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">ACCESSIBLE</text>
+<text x="129.0" y="142" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">open to whoever</text>
+<text x="129.0" y="152" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">has the right</text>
+<rect x="161.0" y="52" width="64" height="64" fill="#ff9100" stroke="#d97a00" stroke-width="1.5"/>
+<path d="M175.0,43.6 L161.0,52" stroke="#d97a00" stroke-width="1.2"/>
+<text x="193.0" y="95.0" font-size="32" font-weight="800" fill="#fff" text-anchor="middle">I</text>
+<text x="193.0" y="130" font-size="7.3" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">INTEROPERABLE</text>
+<text x="193.0" y="142" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">speaks to</text>
+<text x="193.0" y="152" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">every tool</text>
+<rect x="225.0" y="52" width="64" height="64" fill="#ff9100" stroke="#d97a00" stroke-width="1.5"/>
+<path d="M239.0,43.6 L225.0,52" stroke="#d97a00" stroke-width="1.2"/>
+<text x="257.0" y="95.0" font-size="32" font-weight="800" fill="#fff" text-anchor="middle">R</text>
+<text x="257.0" y="130" font-size="7.3" font-weight="800" fill="#041e42" text-anchor="middle" letter-spacing=".3">REUSABLE</text>
+<text x="257.0" y="142" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">serves again</text>
+<text x="257.0" y="152" font-size="7.3" font-weight="500" fill="#5b6b80" text-anchor="middle">and again</text>
+<path d="M93.0,20.6 h15 l7,7 v19 h-22 Z" fill="#fff" stroke="#041e42" stroke-width="1.2"/><path d="M108.0,20.6 v7 h7" fill="none" stroke="#041e42" stroke-width="1"/>
+<text x="104.0" y="38.6" font-size="7" font-weight="800" fill="#b85c00" text-anchor="middle">CSV</text>
+<path d="M157.0,20.6 h15 l7,7 v19 h-22 Z" fill="#fff" stroke="#041e42" stroke-width="1.2"/><path d="M172.0,20.6 v7 h7" fill="none" stroke="#041e42" stroke-width="1"/>
+<text x="168.0" y="38.6" font-size="7" font-weight="800" fill="#b85c00" text-anchor="middle">MD</text>
+<path d="M221.0,20.6 h15 l7,7 v19 h-22 Z" fill="#fff" stroke="#041e42" stroke-width="1.2"/><path d="M236.0,20.6 v7 h7" fill="none" stroke="#041e42" stroke-width="1"/>
+<text x="232.0" y="38.6" font-size="6.5" font-weight="800" fill="#b85c00" text-anchor="middle">JSON</text>
+</svg>
