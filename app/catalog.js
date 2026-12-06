@@ -87,6 +87,12 @@ window.DA_RESOURCES = [
     page: "soundings.html#ch02",
   },
   {
+    id: "c02-soundings-oppezzo-talk", code: "0203", part: "I", where: "Chapter 2 · Follow the North Star",
+    title: "Soundings · Oppezzo talk: Follow the North Star", kind: "page",
+    blurb: "Marily Oppezzo's TEDxStanford talk, Take Your Thoughts for a Walk: why walking opens the mind. The source, in the Soundings.",
+    page: "soundings.html#oppezzo-ted",
+  },
+  {
     id: "c03-quadrants", code: "0301", part: "I", where: "Chapter 3 · Ask Bolder Questions",
     title: "Four quadrants, one gauge of daring", kind: "figure",
     blurb: "From the fishbowl of known knowns to the uncharted unknown unknowns: the further from KK, the more time, options and risk, and the more daring it takes.",
