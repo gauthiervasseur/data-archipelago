@@ -60,7 +60,7 @@ p { margin: 0 0 1em; }
   color: var(--white);
   border-bottom: 3px solid var(--orange);
 }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 32px; height: 68px; max-width: 1240px; }
 .brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; color: var(--white); text-decoration: none; font-weight: 800; letter-spacing: .4px; }
 .brand svg { flex: none; }
 .brand:hover { color: var(--light-o); }
@@ -74,7 +74,7 @@ p { margin: 0 0 1em; }
 .nav .lock::before { content: "⚓ "; }
 .nav-toggle { display: none; background: none; border: 2px solid var(--light-o); color: var(--white); border-radius: 9px; padding: 6px 12px; font: 700 .9rem var(--font); cursor: pointer; }
 
-@media (max-width: 1180px) {
+@media (max-width: 1220px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; top: 71px; left: 0; right: 0; flex-direction: column; background: var(--navy); padding: 10px 24px 18px; border-bottom: 3px solid var(--orange); }
   .nav.open { display: flex; }
@@ -258,7 +258,7 @@ ul.ticks li::before {
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .nav a.nav-news { border: 2px solid var(--orange); padding: 6px 12px; margin-left: 6px; color: var(--light-o); }
 .nav a.nav-news:hover { background: var(--orange); color: var(--navy); }
-@media (max-width: 1180px) {
+@media (max-width: 1220px) {
   .nav a.nav-news { margin: 8px 0 0; display: inline-block; }
 }
 
