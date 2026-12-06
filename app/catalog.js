@@ -105,6 +105,12 @@ window.DA_RESOURCES = [
     page: "ta-corner.html#ch05",
   },
   {
+    id: "c05-navigators-lounge", code: "0503", part: "II", where: "Chapter 5 · Think TACTICALly",
+    title: "Navigators' Lounge: Think TACTICALly", kind: "page",
+    blurb: "The Navigators' Lounge for Chapter 5 · Think TACTICALly, on the book website.",
+    page: "navigators-lounge.html#loop",
+  },
+  {
     id: "c07-dp-dial", code: "0701", part: "II", where: "Chapter 7 · Tune the D / P Dial",
     title: "The D / P dial", kind: "figure",
     blurb: "Deterministic and probabilistic: turning the dial along the loop.",
