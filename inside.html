@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Archipelago · Inside the Book</title>
-<meta name="description" content="Leaf through the first pages of Data Archipelago: the contents, the Prologue and Part I, Bearings.">
+<meta name="description" content="Leaf through sample pages of Data Archipelago: the contents, the Prologue and Part I, Bearings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -63,20 +63,19 @@
   <div class="wrap">
     <span class="kicker">A first look</span>
     <h1>Inside the Book</h1>
-    <p class="lede">Leaf through the first pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>, with its four chapters. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
+    <p class="lede">Leaf through a selection of 13 pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
   </div>
 </section>
 
 <section class="reader" aria-label="Sample pages">
   <div class="wrap">
     <ul class="chapter-index" id="chips">
-        <li><a href="#p1" data-go="1">Contents</a></li>
-        <li><a href="#p5" data-go="5">Prologue</a></li>
-        <li><a href="#p13" data-go="13">Part I</a></li>
-        <li><a href="#p15" data-go="15">Chapter 1</a></li>
-        <li><a href="#p29" data-go="29">Chapter 2</a></li>
-        <li><a href="#p39" data-go="39">Chapter 3</a></li>
-        <li><a href="#p53" data-go="53">Chapter 4</a></li>
+        <li><a href="#s1" data-go="0">Contents</a></li>
+        <li><a href="#s2" data-go="1">Prologue</a></li>
+        <li><a href="#s3" data-go="2">Part I</a></li>
+        <li><a href="#s4" data-go="3">Chapter 1</a></li>
+        <li><a href="#s5" data-go="4">Chapter 2</a></li>
+        <li><a href="#s6" data-go="5">Chapter 3</a></li>
     </ul>
     <div class="spread" id="spread">
       <div class="leaf l" id="left"><img alt="" id="limg"></div>
@@ -89,7 +88,7 @@
       <span class="where" id="where" aria-live="polite"></span>
       <button type="button" id="next" aria-label="Next pages">Next ›</button>
     </div>
-    <div class="controls"><input type="range" id="slider" min="1" max="57" value="1" aria-label="Go to page"></div>
+    <div class="controls"><input type="range" id="slider" min="1" max="7" value="1" aria-label="Go to spread"></div>
     <p class="hint">Use the arrow keys, click the edge of a page, or swipe on a phone.</p>
   </div>
 </section>
@@ -126,47 +125,54 @@
 
 <script>
 {
-  const N = 57;
+  const SPREADS = [[null, 1], [4, 5], [12, 13], [16, 17], [28, 29], [38, 39], [40, 41]];          // [left page, right page]; null = no page on that side
   const src = n => `assets/inside/page-${String(n).padStart(2, "0")}.webp`;
   const $ = id => document.getElementById(id);
   const phone = () => matchMedia("(max-width: 700px)").matches;
-  // book pages: odd numbers on the right, so a spread is (even, odd); page 1 opens alone on the right
-  let cur = 1;
-  const spreadOf = n => phone() ? [null, n] : (n % 2 ? [n - 1 || null, n] : [n, n + 1 <= N ? n + 1 : null]);
-  function show(n, anim = true) {
-    cur = Math.max(1, Math.min(N, n));
-    const [l, r] = spreadOf(cur);
+  // on a phone, one page at a time: the same pages in order
+  const VIEWS = () => phone() ? SPREADS.flatMap((s, k) => s.filter(Boolean).map(p => ({ pages: [null, p], spread: k })))
+                              : SPREADS.map((s, k) => ({ pages: s, spread: k }));
+  let cur = 0, currentSpread = 0;
+  function show(i, anim = true) {
+    const views = VIEWS();
+    cur = Math.max(0, Math.min(views.length - 1, i));
+    const { pages: [l, r], spread } = views[cur];
+    currentSpread = spread;
     for (const [side, p] of [["left", l], ["right", r]]) {
       const leaf = $(side), img = leaf.querySelector("img");
       leaf.classList.toggle("empty", !p);
       if (p) { img.src = src(p); img.alt = `Page ${p}`; img.style.visibility = ""; } else { img.removeAttribute("src"); img.alt = ""; img.style.visibility = "hidden"; }
     }
     const shown = [l, r].filter(Boolean);
-    $("where").textContent = shown.length > 1 ? `Pages ${shown[0]}–${shown[1]} of ${N}` : `Page ${shown[0]} of ${N}`;
-    $("prev").disabled = (l || r) <= 1;
-    $("next").disabled = (r || l) >= N;
-    $("slider").value = cur;
-    document.querySelectorAll("#chips a").forEach(a => {
-      const g = +a.dataset.go, nextG = [...document.querySelectorAll("#chips a")].map(x => +x.dataset.go).filter(x => x > g)[0] || N + 1;
-      a.setAttribute("aria-current", cur >= g && cur < nextG ? "true" : "false");
+    $("where").textContent = (shown.length > 1 ? `Pages ${shown[0]}–${shown[1]}` : `Page ${shown[0]}`) + ` · ${cur + 1} of ${views.length}`;
+    $("prev").disabled = cur === 0;
+    $("next").disabled = cur === views.length - 1;
+    $("slider").max = views.length; $("slider").value = cur + 1;
+    const chips = [...document.querySelectorAll("#chips a")];
+    chips.forEach((a, k) => {
+      const g = +a.dataset.go, nextG = chips[k + 1] ? +chips[k + 1].dataset.go : 1e9;
+      a.setAttribute("aria-current", spread >= g && spread < nextG ? "true" : "false");
     });
     if (anim) { const s = $("spread"); s.classList.remove("turn"); void s.offsetWidth; s.classList.add("turn"); }
-    history.replaceState(null, "", `#p${cur}`);
-    // preload the next spread
-    for (const p of spreadOf(Math.min(N, (r || l) + 1))) if (p) new Image().src = src(p);
+    history.replaceState(null, "", `#s${spread + 1}`);
+    const nx = views[cur + 1];
+    if (nx) for (const p of nx.pages) if (p) new Image().src = src(p);
   }
-  const step = d => { const [l, r] = spreadOf(cur); show(d > 0 ? (r || l) + 1 : (l || r) - 1); };
+  const viewOfSpread = k => Math.max(0, VIEWS().findIndex(v => v.spread === k));
+  const step = d => show(cur + d);
   $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
   $("zprev").onclick = () => step(-1); $("znext").onclick = () => step(1);
-  $("slider").oninput = e => show(+e.target.value, false);
-  document.querySelectorAll("#chips a").forEach(a => a.onclick = e => { e.preventDefault(); show(+a.dataset.go); });
+  $("slider").oninput = e => show(+e.target.value - 1, false);
+  document.querySelectorAll("#chips a").forEach(a => a.onclick = e => { e.preventDefault(); show(viewOfSpread(+a.dataset.go)); });
   addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
   let x0 = null;
   $("spread").addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
   $("spread").addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); x0 = null; });
-  addEventListener("resize", () => show(cur, false));
-  const m = location.hash.match(/^#p(\d+)$/);
-  show(m ? +m[1] : 1, false);
+  // switching between phone and desktop keeps the reader on the same spread
+  let wasPhone = phone();
+  addEventListener("resize", () => { if (phone() !== wasPhone) { wasPhone = !wasPhone; show(viewOfSpread(currentSpread), false); } });
+  const m = location.hash.match(/^#s(\d+)$/);
+  show(m ? viewOfSpread(+m[1] - 1) : 0, false);
 }
 </script>
 </body>
