@@ -21,7 +21,7 @@
 
 window.DA_CONFIG = {
   // Where the companion is hosted. Change it before printing QR codes.
-  baseUrl: "https://gauthiervasseur.github.io/data-archipelago/",
+  baseUrl: "https://data-archipelago.com/",
 };
 
 window.DA_PARTS = [

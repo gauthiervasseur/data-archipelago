@@ -1,39 +1,40 @@
-# Data Archipelago · Companion
+# Data Archipelago: book website
 
-A small web app that readers install on their phone (iPhone or Android) to scan the QR codes printed in the book. Each code opens an "island": a card with the figure, a short text and, when there is one, a link (video, interactive artifact, game). Scanned islands collect in a logbook that lights up the book's parts, from Prologue to Epilogue.
+Static companion site for the book *Data Archipelago* by Gauthier Vasseur. Plain HTML and CSS, no build step. Served at https://data-archipelago.com (GitHub Pages, custom domain in `CNAME`).
 
-It is a PWA (Progressive Web App): no App Store or Play Store. Readers open the address once, then "Add to Home Screen" (Safari: Share button; Chrome: menu). It then opens full screen with its own icon and works offline.
+The companion app's source lives in the book repo (`companion-app/`); `app/` here is its published copy. Book QR codes hold `https://data-archipelago.com/?r=<id>`: the home page forwards them to `app/`.
 
-## Files
+| Page | File | Reached from |
+|---|---|---|
+| Welcome | `index.html` | the book's back cover, search |
+| TA Corner | `ta-corner.html` | QR codes in the book |
+| Navigators' Lounge | `navigators-lounge.html` | QR codes in the book |
+| Chart Room (subscribers) | `chart-room.html` | QR codes, menu |
+| The Author | `author.html` | menu |
+| Companion app (phone QR scanner) | `app/` | `?r=<id>` QR links, redirected from the home page |
 
-| File | What it is |
-|---|---|
-| `catalog.js` | **The content.** One entry per QR code. The only file to edit for new islands. |
-| `index.html` | The app (screens, scanner, logbook). |
-| `figures/` | Book illustrations shown on the cards (copied from `../illustrations`). |
-| `icons/` | The book's insert icons (story, research, case study, opinion, practitioner). |
-| `vendor/jsQR.js` | QR decoder, used where the phone has no built-in one (iPhone Safari). |
-| `sw.js`, `manifest.webmanifest`, `app-icon*` | Offline cache, install settings, home-screen icon. |
-| `tools/make-qr.mjs` | Makes the house-style QR codes to print in the book. |
-| `qr/` | The generated codes (`<id>.svg`) and a test sheet (`qr/index.html`). |
+## QR code links
 
-## Add an island
+Each note has an anchor, so one QR code opens exactly one note:
 
-1. Add an entry to `DA_RESOURCES` in `catalog.js` (copy an existing one; pick a new, short `id`, never reuse one).
-2. If it shows a figure, copy the SVG into `figures/` and add its path to `SHELL` in `sw.js`.
-3. Bump `VERSION` in `sw.js` so installed phones refresh.
-4. Regenerate the codes: `cd tools && npm install && node make-qr.mjs`.
+- `https://<site>/ta-corner.html#ch03` (TA note for chapter 3)
+- `https://<site>/navigators-lounge.html#game-changers` (lounge, Part IV)
 
-## Before printing
+To add a note, copy an `<article class="note" id="...">` block, give it a new unique `id`, and point the QR code at `page.html#that-id`. Never rename an `id` once a QR code is printed.
 
-Set `baseUrl` in `catalog.js` to the real address, then regenerate the codes. Each code holds `<baseUrl>?r=<id>`, so:
-- scanned with the phone's own camera, it opens the companion on that island (no install needed);
-- scanned inside the companion, it opens the island directly.
+## Editing
 
-The code is also printed under each QR in small letters, so readers without a camera can type it.
+- Styles: `assets/css/site.css` (house palette from the book's illustrations).
+- Images: `assets/img/` (copied from the book's `illustrations/`).
+- Author photo: add `assets/img/gauthier.jpg` and uncomment the `<img>` in `author.html`.
+- Header and footer are repeated in each page: change all five files when you edit the menu.
 
-## Host it
+## Chart Room access
 
-The camera needs a secure (https) address. Any static host works: GitHub Pages, Netlify, Cloudflare Pages, or your own site. Upload the whole folder except `tools/`.
+The sign-in form is a placeholder. GitHub Pages serves public files only, so real subscriber content must not be committed here until access control is in place (for example Cloudflare Pages with Cloudflare Access, or a membership service such as Memberstack or Outseta).
 
-Test locally on a computer: `python3 -m http.server 8765` in this folder, then open http://127.0.0.1:8765 (the camera works on localhost). To test on a phone, use the hosted https address.
+## Preview locally
+
+    python3 -m http.server 8000
+
+then open http://localhost:8000
