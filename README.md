@@ -26,7 +26,7 @@ To add a note, copy an `<article class="note" id="...">` block, give it a new un
 
 - Styles: `assets/css/site.css` (house palette from the book's illustrations).
 - Images: `assets/img/` (copied from the book's `illustrations/`).
-- Author photo: add `assets/img/gauthier.jpg` and uncomment the `<img>` in `author.html`.
+- Author photo: `assets/img/gauthier.jpg` (800 x 1000, 4:5).
 - Header and footer are repeated in each page: change all five files when you edit the menu.
 
 ## Chart Room access
