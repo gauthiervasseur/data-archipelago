@@ -75,6 +75,12 @@ window.DA_RESOURCES = [
     figure: "figures/kk-four-quadrants.svg",
   },
   {
+    id: "c03-ta-corner", code: "0302", part: "I", where: "Chapter 3 · Ask Bolder Questions",
+    title: "TA Corner: Ask Bolder Questions", kind: "page",
+    blurb: "The teaching assistant's exercise for Chapter 3, on the book website.",
+    page: "ta-corner.html#ch03",
+  },
+  {
     id: "c04-swap", code: "0401", part: "I", where: "Chapter 4 · Swap the Matrix",
     title: "Explore, consolidate, repeat", kind: "figure",
     blurb: "The fishbowl (90, 5, 5, 0) to avoid, and the growth mindset that swaps between consolidation and exploration.",
