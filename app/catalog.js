@@ -99,6 +99,12 @@ window.DA_RESOURCES = [
     figure: "figures/tactical-two-as.svg",
   },
   {
+    id: "c05-ta-corner", code: "0502", part: "II", where: "Chapter 5 · Think TACTICALly",
+    title: "TA Corner: Think TACTICALly", kind: "page",
+    blurb: "The TA Corner for Chapter 5 · Think TACTICALly, on the book website.",
+    page: "ta-corner.html#ch05",
+  },
+  {
     id: "c07-dp-dial", code: "0701", part: "II", where: "Chapter 7 · Tune the D / P Dial",
     title: "The D / P dial", kind: "figure",
     blurb: "Deterministic and probabilistic: turning the dial along the loop.",
