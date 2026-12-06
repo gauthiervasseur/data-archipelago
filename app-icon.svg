@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Data Archipelago companion">
+<title>Data Archipelago companion</title>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#ff9100" stop-opacity=".5"/><stop offset="1" stop-color="#ff9100" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" fill="#041e42"/>
+<ellipse cx="300" cy="290" rx="170" ry="150" fill="url(#g)"/>
+<path d="M300,290 Q200,170 150,150 M300,290 Q400,240 404,150 M300,290 Q330,380 390,410" fill="none" stroke="#ffb24d" stroke-width="7" stroke-dasharray="18 16" stroke-linecap="round" opacity=".7"/>
+<path d="M190,290 C185,215 250,190 310,200 C380,210 420,250 410,310 C400,370 340,395 270,385 C215,378 193,340 190,290Z" fill="#fff3e6"/>
+<path d="M210,292 C208,232 258,213 308,221 C365,229 392,258 386,306 C380,352 334,370 276,362 C232,356 211,330 210,292Z" fill="#ff9100"/>
+<path d="M240,270 C240,245 262,236 285,240 C305,244 312,258 306,274 C300,288 280,292 262,290 C248,288 240,282 240,270Z" fill="#ffb24d"/>
+<path d="M118,150 C116,128 136,118 156,121 C178,124 188,138 184,156 C180,174 162,180 144,177 C128,174 119,166 118,150Z" fill="#fff3e6"/>
+<path d="M126,150 C126,134 140,128 155,130 C170,132 177,142 174,154 C171,166 158,170 145,168 C133,166 126,160 126,150Z" fill="#ff9100"/>
+<path d="M380,150 C379,135 392,128 405,130 C420,132 427,141 424,153 C421,165 409,169 397,167 C386,165 380,160 380,150Z" fill="#fff3e6"/>
+<path d="M386,150 C386,140 395,135 405,137 C415,139 419,145 417,153 C415,161 407,163 399,162 C391,161 386,157 386,150Z" fill="#ff9100"/>
+<path d="M372,410 C371,398 381,392 392,394 C403,396 408,403 406,412 C404,421 395,424 386,423 C377,422 372,418 372,410Z" fill="#ff9100"/>
+<circle cx="300" cy="282" r="9" fill="#fff"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 250" width="336" height="250" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="Four quadrants from the fishbowl of known knowns to the uncharted unknown unknowns: the further from KK, the more time, options and risk, and the more daring it takes">
+<title>Four quadrants from the fishbowl of known knowns to the uncharted unknown unknowns: the further from KK, the more time, options and risk, and the more daring it takes</title>
+<rect x="17" y="107" width="148" height="86" rx="9" fill="#eceef1" stroke="#c9d1db" stroke-width="1.2"/>
+<text x="28.0" y="131.0" font-size="17" font-weight="800" fill="#041e42" text-anchor="start">KK</text>
+<text x="28.0" y="145.0" font-size="8" font-weight="600" fill="#5b6b80" text-anchor="start">known knowns</text>
+<text x="28.0" y="166.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">our fishbowl: what we</text><text x="28.0" y="177.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">know and run every day</text>
+<path d="M129,121 A13,13 0 1 0 147,121 Z" fill="#eef4fa"/><path d="M129,121 A13,13 0 1 0 147,121" fill="none" stroke="#5b6b80" stroke-width="1.4"/><path d="M127,126 q3,-2 5,0 t5,0 t5,0 t5,0" fill="none" stroke="#cfdfee" stroke-width="1"/><ellipse cx="137" cy="134" rx="4" ry="2.4" fill="#b85c00"/><path d="M140.5,134 l3.5,-2.4 v4.8z" fill="#b85c00"/>
+<rect x="17" y="15" width="148" height="86" rx="9" fill="#fff3e6" stroke="#edcba5" stroke-width="1.2"/>
+<text x="28.0" y="39.0" font-size="17" font-weight="800" fill="#041e42" text-anchor="start">UK</text>
+<text x="28.0" y="53.0" font-size="8" font-weight="600" fill="#5b6b80" text-anchor="start">unknown knowns</text>
+<text x="28.0" y="74.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">what we always knew,</text><text x="28.0" y="85.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">rediscovered</text>
+<circle cx="132.0" cy="29.2" r="4.1" fill="#5b6b80" stroke="#fff" stroke-width="2" paint-order="stroke" stroke-linejoin="round"/><path d="M125.7,42.7 a6.3,7.2 0 0 1 12.6,0Z" fill="#5b6b80" stroke="#fff" stroke-width="2" paint-order="stroke" stroke-linejoin="round"/><circle cx="145.0" cy="29.2" r="4.1" fill="#ff9100" stroke="#fff" stroke-width="2" paint-order="stroke" stroke-linejoin="round"/><path d="M138.7,42.7 a6.3,7.2 0 0 1 12.6,0Z" fill="#ff9100" stroke="#fff" stroke-width="2" paint-order="stroke" stroke-linejoin="round"/>
+<rect x="171" y="107" width="148" height="86" rx="9" fill="#fff3e6" stroke="#edcba5" stroke-width="1.2"/>
+<text x="182.0" y="131.0" font-size="17" font-weight="800" fill="#041e42" text-anchor="start">KU</text>
+<text x="182.0" y="145.0" font-size="8" font-weight="600" fill="#5b6b80" text-anchor="start">known unknowns</text>
+<text x="182.0" y="166.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">questions named</text><text x="182.0" y="177.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">but not answered</text>
+<path d="M287,126 a5,5 0 1 1 7,4.5 c-2,1 -2,2 -2,4" fill="none" stroke="#041e42" stroke-width="2.2" stroke-linecap="round"/><circle cx="292" cy="139" r="1.6" fill="#ff9100"/>
+<rect x="171" y="15" width="148" height="86" rx="9" fill="#ffd9a8" stroke="#ff9100" stroke-width="1.2"/>
+<text x="182.0" y="39.0" font-size="17" font-weight="800" fill="#b85c00" text-anchor="start">UU</text>
+<text x="182.0" y="53.0" font-size="8" font-weight="600" fill="#5b6b80" text-anchor="start">unknown unknowns</text>
+<text x="182.0" y="74.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">the next big thing:</text><text x="182.0" y="85.0" font-size="8" font-weight="600" fill="#041e42" text-anchor="start">infinite and uncharted</text>
+<path d="M292,28 q1.5,8.5 10,10 q-8.5,1.5 -10,10 q-1.5,-8.5 -10,-10 q8.5,-1.5 10,-10Z" fill="#ff9100"/><path d="M301,29 q.6,3.4 4,4 q-3.4,.6 -4,4 q-.6,-3.4 -4,-4 q3.4,-.6 4,-4Z" fill="#ffb24d"/>
+<defs><linearGradient id="dare" x1="0" x2="1"><stop offset="0" stop-color="#041e42"/><stop offset="1" stop-color="#ff9100"/></linearGradient></defs>
+<text x="17.0" y="207.0" font-size="7.6" font-weight="800" fill="#b85c00" text-anchor="start" letter-spacing="1.1">GAUGE OF DARING</text>
+<rect x="17" y="214" width="302" height="6" rx="3" fill="url(#dare)"/>
+<circle cx="26.1" cy="217" r="4.2" fill="#fff" stroke="#041e42" stroke-width="1.6"/>
+<circle cx="168.0" cy="217" r="4.2" fill="#fff" stroke="#041e42" stroke-width="1.6"/>
+<text x="168.0" y="208.0" font-size="7.6" font-weight="800" fill="#041e42" text-anchor="middle">UK · KU</text>
+<circle cx="309.9" cy="217" r="4.2" fill="#fff" stroke="#b85c00" stroke-width="1.6"/>
+<text x="309.9" y="208.0" font-size="7.6" font-weight="800" fill="#b85c00" text-anchor="end">UU</text>
+<text x="17.0" y="234.0" font-size="7.6" font-weight="600" fill="#5b6b80" text-anchor="start">comfort</text>
+<text x="168.0" y="234.0" font-size="7.6" font-weight="600" fill="#041e42" text-anchor="middle">more time, options and risk</text>
+<text x="319.0" y="234.0" font-size="7.6" font-weight="700" fill="#b85c00" text-anchor="end">entrepreneurship</text>
+</svg>

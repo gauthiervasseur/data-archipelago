@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1120" width="1840" height="1120" font-family="Montserrat, Arial, sans-serif">
+<rect width="1840" height="1120" fill="#ffffff"/>
+<defs>
+<pattern id="h1" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#041e42" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#041e42" stroke-width="3.4"/></pattern>
+<pattern id="h2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3d6bb3" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#3d6bb3" stroke-width="3.4"/></pattern>
+<pattern id="h3" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f5b75a" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#f5b75a" stroke-width="3.4"/></pattern>
+<pattern id="h4" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ff9100" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#ff9100" stroke-width="3.4"/></pattern>
+<pattern id="h5" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#b85c00" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#b85c00" stroke-width="3.4"/></pattern>
+<linearGradient id="pd" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#b85c00"/><stop offset="0.25" stop-color="#ff9100"/><stop offset="0.50" stop-color="#f5b75a"/><stop offset="0.75" stop-color="#3d6bb3"/><stop offset="1.00" stop-color="#041e42"/></linearGradient>
+<marker id="loop" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#041e42" fill-opacity="0.45"/></marker>
+<marker id="up" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b85c00"/></marker>
+<marker id="km" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b85c00"/></marker>
+</defs>
+<rect x="40" y="24" width="1760" height="44" rx="8" fill="#041e42"/>
+<text x="62" y="52" font-size="15" fill="#ffffff"><tspan font-weight="800" fill="#ff9100" letter-spacing="1.2">SET IT FOR RUN TIME</tspan>   Start at the core. Move out only when the task needs language or judgment, and the time saved pays for the variation, the tokens and the dependence.</text>
+<path d="M552.1,436.7 A99,99 0 0 1 616.1,471.7 L583.1,499.2 A56,56 0 0 0 546.8,479.4 Z" fill="url(#h1)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M557.3,394.1 A142,142 0 0 1 649.2,444.2 L616.1,471.7 A99,99 0 0 0 552.1,436.7 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M562.5,351.4 A185,185 0 0 1 682.2,416.7 L649.2,444.2 A142,142 0 0 0 557.3,394.1 Z" fill="url(#h3)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M567.8,308.7 A228,228 0 0 1 715.3,389.2 L682.2,416.7 A185,185 0 0 0 562.5,351.4 Z" fill="#ff9100" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M573.0,266.0 A271,271 0 0 1 748.4,361.7 L715.3,389.2 A228,228 0 0 0 567.8,308.7 Z" fill="url(#h5)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M616.1,471.7 A99,99 0 0 1 638.8,541.0 L595.9,538.4 A56,56 0 0 0 583.1,499.2 Z" fill="url(#h1)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M649.2,444.2 A142,142 0 0 1 681.7,543.7 L638.8,541.0 A99,99 0 0 0 616.1,471.7 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M682.2,416.7 A185,185 0 0 1 724.7,546.3 L681.7,543.7 A142,142 0 0 0 649.2,444.2 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M715.3,389.2 A228,228 0 0 1 767.6,548.9 L724.7,546.3 A185,185 0 0 0 682.2,416.7 Z" fill="url(#h4)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M748.4,361.7 A271,271 0 0 1 810.5,551.5 L767.6,548.9 A228,228 0 0 0 715.3,389.2 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M757.4,361.8 A278,278 0 0 1 817.8,546.2" fill="none" stroke="#ff9100" stroke-width="5" stroke-linecap="round"/>
+<path d="M638.8,541.0 A99,99 0 0 1 607.8,607.1 L578.4,575.8 A56,56 0 0 0 595.9,538.4 Z" fill="#041e42" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M681.7,543.7 A142,142 0 0 1 637.3,638.4 L607.8,607.1 A99,99 0 0 0 638.8,541.0 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M724.7,546.3 A185,185 0 0 1 666.8,669.7 L637.3,638.4 A142,142 0 0 0 681.7,543.7 Z" fill="url(#h3)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M767.6,548.9 A228,228 0 0 1 696.2,701.1 L666.8,669.7 A185,185 0 0 0 724.7,546.3 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M810.5,551.5 A271,271 0 0 1 725.7,732.4 L696.2,701.1 A228,228 0 0 0 767.6,548.9 Z" fill="url(#h5)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M607.8,607.1 A99,99 0 0 1 540.0,634.0 L540.0,591.0 A56,56 0 0 0 578.4,575.8 Z" fill="#041e42" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M637.3,638.4 A142,142 0 0 1 540.0,677.0 L540.0,634.0 A99,99 0 0 0 607.8,607.1 Z" fill="url(#h2)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M666.8,669.7 A185,185 0 0 1 540.0,720.0 L540.0,677.0 A142,142 0 0 0 637.3,638.4 Z" fill="url(#h3)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M696.2,701.1 A228,228 0 0 1 540.0,763.0 L540.0,720.0 A185,185 0 0 0 666.8,669.7 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M725.7,732.4 A271,271 0 0 1 540.0,806.0 L540.0,763.0 A228,228 0 0 0 696.2,701.1 Z" fill="url(#h5)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M540.0,634.0 A99,99 0 0 1 472.2,607.1 L501.6,575.8 A56,56 0 0 0 540.0,591.0 Z" fill="#041e42" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M540.0,677.0 A142,142 0 0 1 442.7,638.4 L472.2,607.1 A99,99 0 0 0 540.0,634.0 Z" fill="#3d6bb3" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M540.0,720.0 A185,185 0 0 1 413.2,669.7 L442.7,638.4 A142,142 0 0 0 540.0,677.0 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M540.0,763.0 A228,228 0 0 1 383.8,701.1 L413.2,669.7 A185,185 0 0 0 540.0,720.0 Z" fill="url(#h4)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M540.0,806.0 A271,271 0 0 1 354.3,732.4 L383.8,701.1 A228,228 0 0 0 540.0,763.0 Z" fill="url(#h5)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M472.2,607.1 A99,99 0 0 1 441.2,541.0 L484.1,538.4 A56,56 0 0 0 501.6,575.8 Z" fill="#041e42" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M442.7,638.4 A142,142 0 0 1 398.3,543.7 L441.2,541.0 A99,99 0 0 0 472.2,607.1 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M413.2,669.7 A185,185 0 0 1 355.3,546.3 L398.3,543.7 A142,142 0 0 0 442.7,638.4 Z" fill="url(#h3)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M383.8,701.1 A228,228 0 0 1 312.4,548.9 L355.3,546.3 A185,185 0 0 0 413.2,669.7 Z" fill="#ff9100" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M354.3,732.4 A271,271 0 0 1 269.5,551.5 L312.4,548.9 A228,228 0 0 0 383.8,701.1 Z" fill="url(#h5)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M441.2,541.0 A99,99 0 0 1 463.9,471.7 L496.9,499.2 A56,56 0 0 0 484.1,538.4 Z" fill="url(#h1)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M398.3,543.7 A142,142 0 0 1 430.8,444.2 L463.9,471.7 A99,99 0 0 0 441.2,541.0 Z" fill="url(#h2)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M355.3,546.3 A185,185 0 0 1 397.8,416.7 L430.8,444.2 A142,142 0 0 0 398.3,543.7 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M312.4,548.9 A228,228 0 0 1 364.7,389.2 L397.8,416.7 A185,185 0 0 0 355.3,546.3 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M269.5,551.5 A271,271 0 0 1 331.6,361.7 L364.7,389.2 A228,228 0 0 0 312.4,548.9 Z" fill="#eef1f5" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M262.2,546.2 A278,278 0 0 1 322.6,361.8" fill="none" stroke="#ff9100" stroke-width="5" stroke-linecap="round"/>
+<path d="M463.9,471.7 A99,99 0 0 1 527.9,436.7 L533.2,479.4 A56,56 0 0 0 496.9,499.2 Z" fill="#041e42" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M430.8,444.2 A142,142 0 0 1 522.7,394.1 L527.9,436.7 A99,99 0 0 0 463.9,471.7 Z" fill="url(#h2)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M397.8,416.7 A185,185 0 0 1 517.5,351.4 L522.7,394.1 A142,142 0 0 0 430.8,444.2 Z" fill="url(#h3)" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M364.7,389.2 A228,228 0 0 1 512.2,308.7 L517.5,351.4 A185,185 0 0 0 397.8,416.7 Z" fill="#ff9100" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M331.6,361.7 A271,271 0 0 1 507.0,266.0 L512.2,308.7 A228,228 0 0 0 364.7,389.2 Z" fill="#b85c00" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="540" cy="535" r="142" fill="none" stroke="#ffffff" stroke-width="6"/>
+<circle cx="540" cy="535" r="142" fill="none" stroke="#ac2929" stroke-width="2.6" stroke-dasharray="9 6"/>
+<circle cx="540" cy="535" r="53" fill="#ffffff" stroke="#041e42" stroke-opacity="0.18" stroke-width="1.5"/>
+<text x="540" y="523" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="0.3" fill="#041e42">DETERMINISTIC</text>
+<text x="540" y="538" text-anchor="middle" font-size="10" fill="#5b6b80">token-free</text>
+<text x="540" y="551" text-anchor="middle" font-size="10" fill="#5b6b80">model-free</text>
+<text x="540" y="564" text-anchor="middle" font-size="10" font-weight="700" fill="#176c44">can be yours</text>
+<line x1="540" y1="481" x2="540" y2="254" stroke="#b85c00" stroke-width="2" marker-end="url(#up)"/>
+<circle cx="540" cy="457.5" r="10" fill="#ffffff" stroke="#041e42" stroke-width="2.5"/>
+<text x="540" y="461.8" text-anchor="middle" font-size="12" font-weight="800" fill="#041e42">1</text>
+<circle cx="540" cy="414.5" r="10" fill="#ffffff" stroke="#3d6bb3" stroke-width="2.5"/>
+<text x="540" y="418.8" text-anchor="middle" font-size="12" font-weight="800" fill="#041e42">2</text>
+<circle cx="540" cy="371.5" r="10" fill="#ffffff" stroke="#f5b75a" stroke-width="2.5"/>
+<text x="540" y="375.8" text-anchor="middle" font-size="12" font-weight="800" fill="#041e42">3</text>
+<circle cx="540" cy="328.5" r="10" fill="#ffffff" stroke="#ff9100" stroke-width="2.5"/>
+<text x="540" y="332.8" text-anchor="middle" font-size="12" font-weight="800" fill="#041e42">4</text>
+<circle cx="540" cy="285.5" r="10" fill="#ffffff" stroke="#b85c00" stroke-width="2.5"/>
+<text x="540" y="289.8" text-anchor="middle" font-size="12" font-weight="800" fill="#041e42">5</text>
+<circle cx="540.0" cy="393.0" r="8.5" fill="#ffffff" stroke="#ac2929" stroke-width="2"/>
+<path d="M543.0,389.5 A4.6,4.6 0 1 1 537.0,389.5 M540.0,387.2 L540.0,392.2" fill="none" stroke="#ac2929" stroke-width="1.9" stroke-linecap="round"/>
+<text x="540" y="180" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="1.5" fill="#b85c00">PROBABILISTIC</text>
+<text x="540" y="200" text-anchor="middle" font-size="13" fill="#b85c00">token-heavy · model-dependent</text>
+<text x="540" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#ac2929">someone else holds the switch</text>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(762.2,350.2) rotate(50.2)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(828.5,552.6) rotate(93.5)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(738.0,745.5) rotate(136.8)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(540.0,824.0) rotate(180.0)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(342.0,745.5) rotate(223.2)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(251.5,552.6) rotate(266.5)" fill="#041e42" fill-opacity="0.45"/>
+<path d="M-4.5,-5.5 L5,0 L-4.5,5.5 Z" transform="translate(317.8,350.2) rotate(309.8)" fill="#041e42" fill-opacity="0.45"/>
+<circle cx="685.2" cy="269.0" r="17" fill="#041e42"/>
+<text x="685.2" y="275.3" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">T</text>
+<text x="711.2" y="259.0" text-anchor="start" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">THINK</text>
+<text x="711.2" y="278.0" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">Explore wide:</text>
+<text x="711.2" y="295.0" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">variation helps here</text>
+<circle cx="828.0" cy="440.7" r="17" fill="#ff9100"/>
+<text x="828.0" y="447.0" text-anchor="middle" font-size="18" font-weight="800" fill="#041e42">A</text>
+<text x="854.0" y="417.7" text-anchor="start" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">ASK</text>
+<text x="854.0" y="436.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">You write the question;</text>
+<text x="854.0" y="453.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">AI only challenges it</text>
+<rect x="854.0" y="459.7" width="128.9" height="20" rx="10" fill="#ffffff" stroke="#ff9100" stroke-width="1.6"/>
+<text x="918.4" y="473.7" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1" fill="#b85c00">HUMAN, ALWAYS</text>
+<circle cx="814.3" cy="663.7" r="17" fill="#041e42"/>
+<text x="814.3" y="670.0" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">C</text>
+<text x="840.3" y="653.7" text-anchor="start" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">COLLECT</text>
+<text x="840.3" y="672.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">Code extracts;</text>
+<text x="840.3" y="689.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">an LLM reads documents, at a cost</text>
+<circle cx="651.7" cy="816.7" r="17" fill="#041e42"/>
+<text x="651.7" y="823.0" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">T</text>
+<text x="677.7" y="806.7" text-anchor="start" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">TRANSFORM</text>
+<text x="677.7" y="825.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">Code runs it;</text>
+<text x="677.7" y="842.7" text-anchor="start" font-size="13" fill="#041e42" fill-opacity="0.85">AI may write the code</text>
+<circle cx="428.3" cy="816.7" r="17" fill="#041e42"/>
+<text x="428.3" y="823.0" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">I</text>
+<text x="402.3" y="806.7" text-anchor="end" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">INTERROGATE</text>
+<text x="402.3" y="825.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">Code computes;</text>
+<text x="402.3" y="842.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">AI questions the result</text>
+<circle cx="265.7" cy="663.7" r="17" fill="#041e42"/>
+<text x="265.7" y="670.0" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">C</text>
+<text x="239.7" y="653.7" text-anchor="end" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">COMMUNICATE</text>
+<text x="239.7" y="672.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">AI drafts the words;</text>
+<text x="239.7" y="689.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">code renders the numbers</text>
+<circle cx="252.0" cy="440.7" r="17" fill="#ff9100"/>
+<text x="252.0" y="447.0" text-anchor="middle" font-size="18" font-weight="800" fill="#041e42">A</text>
+<text x="226.0" y="417.7" text-anchor="end" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">ACT</text>
+<text x="226.0" y="436.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">You decide;</text>
+<text x="226.0" y="453.7" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">code runs the set steps</text>
+<rect x="97.1" y="459.7" width="128.9" height="20" rx="10" fill="#ffffff" stroke="#ff9100" stroke-width="1.6"/>
+<text x="161.6" y="473.7" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1" fill="#b85c00">HUMAN, ALWAYS</text>
+<circle cx="394.8" cy="269.0" r="17" fill="#041e42"/>
+<text x="394.8" y="275.3" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">L</text>
+<text x="368.8" y="259.0" text-anchor="end" font-size="16" font-weight="800" letter-spacing="1" fill="#041e42">LEARN</text>
+<text x="368.8" y="278.0" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">AI proposes;</text>
+<text x="368.8" y="295.0" text-anchor="end" font-size="13" fill="#041e42" fill-opacity="0.85">the repository remembers</text>
+<rect x="224.6" y="893" width="16" height="16" rx="3" fill="#041e42" stroke="#041e42" stroke-opacity="0.25"/>
+<text x="246.6" y="906" font-size="13" fill="#041e42">Run here</text>
+<rect x="332.7" y="893" width="16" height="16" rx="3" fill="url(#h1)" stroke="#041e42" stroke-opacity="0.25"/>
+<text x="354.7" y="906" font-size="13" fill="#041e42">With guardrails</text>
+<rect x="481.7" y="893" width="16" height="16" rx="3" fill="#eef1f5" stroke="#041e42" stroke-opacity="0.25"/>
+<text x="503.7" y="906" font-size="13" fill="#041e42">Keep out</text>
+<rect x="589.0" y="891" width="128.9" height="20" rx="10" fill="#ffffff" stroke="#ff9100" stroke-width="1.6"/>
+<text x="653.5" y="905" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1" fill="#b85c00">HUMAN, ALWAYS</text>
+<text x="725.9" y="906" font-size="13" fill="#041e42">you own the output</text>
+<text x="1110" y="104" font-size="17" font-weight="800" letter-spacing="1.5" fill="#041e42">THE RADIUS, UNROLLED</text>
+<text x="1110" y="126" font-size="13.5" fill="#5b6b80">One question sets the ring: what produces the output each time the step runs?</text>
+<text x="1178" y="162" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">RING · WHAT PRODUCES</text>
+<text x="1178" y="176" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">THE OUTPUT</text>
+<text x="1368" y="162" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">SAME ANSWER</text>
+<text x="1368" y="176" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">TWICE?</text>
+<text x="1478" y="162" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">DEPENDS ON</text>
+<text x="1478" y="176" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">A MODEL?</text>
+<text x="1588" y="162" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">TOKENS</text>
+<text x="1588" y="176" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#041e42">EACH RUN</text>
+<text x="1698" y="162" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#ac2929">WHO CAN</text>
+<text x="1698" y="176" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#ac2929">SWITCH IT OFF?</text>
+<rect x="1110" y="190" width="18" height="340" rx="9" fill="url(#pd)"/>
+<text transform="translate(1123.2,202) rotate(-90)" text-anchor="end" font-size="10" font-weight="800" letter-spacing="1" fill="#ffffff">PROBABILISTIC</text>
+<text transform="translate(1123.2,518) rotate(-90)" text-anchor="start" font-size="10" font-weight="800" letter-spacing="1" fill="#ffffff">DETERMINISTIC</text>
+<rect x="1136" y="192" width="674" height="64" rx="6" fill="#b85c00" fill-opacity="0.08"/>
+<circle cx="1156.0" cy="224.0" r="13" fill="#b85c00"/>
+<text x="1156.0" y="229.0" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">5</text>
+<text x="1178" y="210" font-size="15" font-weight="800" fill="#041e42">Agents</text>
+<text x="1178" y="227" font-size="12" fill="#5b6b80">an LLM that plans,</text>
+<text x="1178" y="242" font-size="12" fill="#5b6b80">loops and calls tools</text>
+<text x="1368" y="212" font-size="12" fill="#041e42">drift compounds,</text>
+<text x="1368" y="227" font-size="12" fill="#041e42">step after step</text>
+<text x="1478" y="212" font-size="12" fill="#041e42">the model, plus</text>
+<text x="1478" y="227" font-size="12" fill="#041e42">every tool it calls</text>
+<text x="1588" y="212" font-size="12" fill="#041e42">per step, ×</text>
+<text x="1588" y="227" font-size="12" fill="#041e42">every loop</text>
+<text x="1698" y="212" font-size="12" fill="#041e42">all of ring 4, plus</text>
+<text x="1698" y="227" font-size="12" fill="#041e42">every tool's owner</text>
+<rect x="1136" y="260" width="674" height="64" rx="6" fill="#ff9100" fill-opacity="0.08"/>
+<circle cx="1156.0" cy="292.0" r="13" fill="#ff9100"/>
+<text x="1156.0" y="297.0" text-anchor="middle" font-size="14" font-weight="800" fill="#041e42">4</text>
+<text x="1178" y="278" font-size="15" font-weight="800" fill="#041e42">Open LLM</text>
+<text x="1178" y="295" font-size="12" fill="#5b6b80">chat, drafting, critique</text>
+<text x="1368" y="280" font-size="12" fill="#041e42">a new answer</text>
+<text x="1368" y="295" font-size="12" fill="#041e42">every run</text>
+<text x="1478" y="280" font-size="12" fill="#041e42">the LLM and</text>
+<text x="1478" y="295" font-size="12" fill="#041e42">its version</text>
+<text x="1588" y="280" font-size="12" fill="#041e42">per exchange,</text>
+<text x="1588" y="295" font-size="12" fill="#041e42">grows with</text>
+<text x="1588" y="310" font-size="12" fill="#041e42">context</text>
+<text x="1698" y="280" font-size="12" fill="#041e42">the LLM's maker,</text>
+<text x="1698" y="295" font-size="12" fill="#041e42">its cloud, their</text>
+<text x="1698" y="310" font-size="12" fill="#041e42">governments</text>
+<rect x="1136" y="328" width="674" height="64" rx="6" fill="#f5b75a" fill-opacity="0.08"/>
+<circle cx="1156.0" cy="360.0" r="13" fill="#f5b75a"/>
+<text x="1156.0" y="365.0" text-anchor="middle" font-size="14" font-weight="800" fill="#041e42">3</text>
+<text x="1178" y="346" font-size="15" font-weight="800" fill="#041e42">Boxed LLM</text>
+<text x="1178" y="363" font-size="12" fill="#5b6b80">one call per item, set output:</text>
+<text x="1178" y="378" font-size="12" fill="#5b6b80">a label, a row, a JSON</text>
+<text x="1368" y="348" font-size="12" fill="#041e42">small variations,</text>
+<text x="1368" y="363" font-size="12" fill="#041e42">boxed by the</text>
+<text x="1368" y="378" font-size="12" fill="#041e42">format</text>
+<text x="1478" y="348" font-size="12" fill="#041e42">the LLM and</text>
+<text x="1478" y="363" font-size="12" fill="#041e42">its version</text>
+<text x="1588" y="348" font-size="12" fill="#041e42">per item</text>
+<text x="1698" y="348" font-size="12" fill="#041e42">the LLM's maker,</text>
+<text x="1698" y="363" font-size="12" fill="#041e42">its cloud, their</text>
+<text x="1698" y="378" font-size="12" fill="#041e42">governments</text>
+<rect x="1136" y="396" width="674" height="64" rx="6" fill="#3d6bb3" fill-opacity="0.08"/>
+<circle cx="1156.0" cy="428.0" r="13" fill="#3d6bb3"/>
+<text x="1156.0" y="433.0" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">2</text>
+<text x="1178" y="414" font-size="15" font-weight="800" fill="#041e42">Trained model</text>
+<text x="1178" y="431" font-size="12" fill="#5b6b80">machine learning,</text>
+<text x="1178" y="446" font-size="12" fill="#5b6b80">frozen: scores, forecasts</text>
+<text x="1368" y="416" font-size="12" fill="#041e42">same output</text>
+<text x="1368" y="431" font-size="12" fill="#041e42">while frozen</text>
+<text x="1478" y="416" font-size="12" fill="#041e42">your own</text>
+<text x="1478" y="431" font-size="12" fill="#041e42">model; it drifts</text>
+<text x="1588" y="416" font-size="12" fill="#041e42">none</text>
+<text x="1698" y="416" font-size="12" fill="#041e42">you, or the</text>
+<text x="1698" y="431" font-size="12" fill="#041e42">cloud you rent</text>
+<rect x="1136" y="464" width="674" height="64" rx="6" fill="#041e42" fill-opacity="0.08"/>
+<circle cx="1156.0" cy="496.0" r="13" fill="#041e42"/>
+<text x="1156.0" y="501.0" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">1</text>
+<text x="1178" y="482" font-size="15" font-weight="800" fill="#041e42">Code &amp; rules</text>
+<text x="1178" y="499" font-size="12" fill="#5b6b80">code, SQL, BI, templates,</text>
+<text x="1178" y="514" font-size="12" fill="#5b6b80">repositories, sheets &amp; slides</text>
+<text x="1368" y="484" font-size="12" fill="#041e42">same output,</text>
+<text x="1368" y="499" font-size="12" fill="#041e42">every run</text>
+<text x="1478" y="484" font-size="12" fill="#041e42">none: runs</text>
+<text x="1478" y="499" font-size="12" fill="#041e42">without AI</text>
+<text x="1588" y="484" font-size="12" fill="#041e42">none</text>
+<text x="1698" y="484" font-size="12" fill="#041e42">you, or the cloud</text>
+<text x="1698" y="499" font-size="12" fill="#041e42">and SaaS you rent</text>
+<line x1="1136" y1="394" x2="1810" y2="394" stroke="#ffffff" stroke-width="6"/>
+<line x1="1136" y1="394" x2="1810" y2="394" stroke="#ac2929" stroke-width="2.6" stroke-dasharray="9 6"/>
+<circle cx="1156.0" cy="394.0" r="8.5" fill="#ffffff" stroke="#ac2929" stroke-width="2"/>
+<path d="M1159.0,390.5 A4.6,4.6 0 1 1 1153.0,390.5 M1156.0,388.2 L1156.0,393.2" fill="none" stroke="#ac2929" stroke-width="1.9" stroke-linecap="round"/>
+<rect x="40" y="942" width="1760" height="132" rx="10" fill="#ffffff" stroke="#ac2929" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="66.0" cy="968.0" r="9.5" fill="#ffffff" stroke="#ac2929" stroke-width="2"/>
+<path d="M69.5,963.8 A5.5,5.5 0 1 1 62.5,963.8 M66.0,961.3 L66.0,967.2" fill="none" stroke="#ac2929" stroke-width="1.9" stroke-linecap="round"/>
+<text x="84" y="973" font-size="15" font-weight="800" letter-spacing="1.5" fill="#ac2929">THE SWITCH LINE</text>
+<line x1="84" y1="982" x2="246.9" y2="982" stroke="#ac2929" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="58" y="1004" font-size="13" fill="#041e42">Beyond it, someone else can limit, cut or</text>
+<text x="58" y="1022" font-size="13" fill="#041e42">reprice the step, or be ordered to.</text>
+<text x="390" y="973" font-size="13" font-weight="800" letter-spacing="1.2" fill="#176c44">PUSHES IT OUT<tspan dx="10" font-weight="400" font-style="italic" letter-spacing="0">you keep control</tspan></text>
+<path d="M390,999 L401,999 L395.5,989 Z" fill="#176c44"/>
+<text x="410" y="1000" font-size="13" fill="#041e42">Open-weight models on your own servers</text>
+<path d="M390,1024 L401,1024 L395.5,1014 Z" fill="#176c44"/>
+<text x="410" y="1025" font-size="13" fill="#041e42">A second provider, tested and ready</text>
+<path d="M390,1049 L401,1049 L395.5,1039 Z" fill="#176c44"/>
+<text x="410" y="1050" font-size="13" fill="#041e42">The killer move: code that runs alone</text>
+<text x="785" y="973" font-size="13" font-weight="800" letter-spacing="1.2" fill="#ac2929">PULLS IT IN<tspan dx="10" font-weight="400" font-style="italic" letter-spacing="0">you lose control</tspan></text>
+<path d="M785,989 L796,989 L790.5,999 Z" fill="#ac2929"/>
+<text x="805" y="1000" font-size="13" fill="#041e42">Core tools rented as foreign SaaS</text>
+<path d="M785,1014 L796,1014 L790.5,1024 Z" fill="#ac2929"/>
+<text x="805" y="1025" font-size="13" fill="#041e42">Data held under another country's law</text>
+<path d="M785,1039 L796,1039 L790.5,1049 Z" fill="#ac2929"/>
+<text x="805" y="1050" font-size="13" fill="#041e42">One provider, and no tested exit</text>
+<line x1="1178" y1="958" x2="1178" y2="1058" stroke="#041e42" stroke-opacity="0.15"/>
+<text x="1200" y="973" font-size="13" font-weight="800" letter-spacing="1.2" fill="#041e42">THE SWITCH-OFF TEST</text>
+<text x="1200" y="1000" font-size="13" font-weight="700" fill="#041e42">If every rented model went dark tomorrow, which stages would still run?</text>
+<text x="1200" y="1018" font-size="13" font-weight="400" fill="#041e42">On this setting: all but Think. Communicate and Learn run degraded, but the numbers</text>
+<text x="1200" y="1036" font-size="13" font-weight="400" fill="#041e42">and the memory stay.</text>
+<text x="1110" y="566" font-size="15" font-weight="800" letter-spacing="1.5" fill="#041e42">YOUR ARSENAL ON THE DIAL</text>
+<text x="1110" y="586" font-size="13" fill="#5b6b80">The rings you light across the eight stages are your mix.</text>
+<rect x="1113.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1160.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">A</text>
+<text x="1160.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">Agents</text>
+<circle cx="1160.0" cy="685.0" r="10" fill="#b85c00"/>
+<text x="1160.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">5</text>
+<rect x="1213.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1260.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">R</text>
+<text x="1260.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">Repositories</text>
+<circle cx="1260.0" cy="685.0" r="10" fill="#041e42"/>
+<text x="1260.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text>
+<rect x="1313.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1360.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">S</text>
+<text x="1360.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">Sheets &amp;</text>
+<text x="1360.0" y="660" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">slides</text>
+<circle cx="1360.0" cy="685.0" r="10" fill="#041e42"/>
+<text x="1360.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text>
+<rect x="1413.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1460.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">E</text>
+<text x="1460.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">Executable</text>
+<text x="1460.0" y="660" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">code</text>
+<circle cx="1460.0" cy="685.0" r="10" fill="#041e42"/>
+<text x="1460.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text>
+<rect x="1513.0" y="598" width="94.0" height="104" rx="8" fill="#041e42" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1560.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#ff9100">N</text>
+<text x="1560.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ffffff">Natural</text>
+<text x="1560.0" y="660" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ffffff">intelligence</text>
+<text x="1560.0" y="690" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#ff9100">off the dial</text>
+<rect x="1613.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1660.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">A</text>
+<text x="1660.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">Analytics &amp; BI</text>
+<circle cx="1660.0" cy="685.0" r="10" fill="#041e42"/>
+<text x="1660.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text>
+<rect x="1713.0" y="598" width="94.0" height="104" rx="8" fill="#ffffff" stroke="#041e42" stroke-opacity="0.2"/>
+<text x="1760.0" y="626" text-anchor="middle" font-size="22" font-weight="800" fill="#041e42">L</text>
+<text x="1760.0" y="646" text-anchor="middle" font-size="11.5" font-weight="600" fill="#041e42">LLMs &amp; ML</text>
+<circle cx="1736.0" cy="685.0" r="10" fill="#3d6bb3"/>
+<text x="1736.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2</text>
+<circle cx="1760.0" cy="685.0" r="10" fill="#f5b75a"/>
+<text x="1760.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#041e42">3</text>
+<circle cx="1784.0" cy="685.0" r="10" fill="#ff9100"/>
+<text x="1784.0" y="689.0" text-anchor="middle" font-size="11" font-weight="800" fill="#041e42">4</text>
+<rect x="1110" y="718" width="343.0" height="202" rx="10" fill="#ffffff" stroke="#ff9100" stroke-width="2"/>
+<text x="1128" y="748" font-size="15" font-weight="800" letter-spacing="1.5" fill="#b85c00">THE KILLER MOVE</text>
+<circle cx="1144.0" cy="780.0" r="14" fill="#ff9100"/>
+<text x="1144.0" y="785.0" text-anchor="middle" font-size="14" font-weight="800" fill="#041e42">4</text>
+<circle cx="1419.0" cy="780.0" r="14" fill="#041e42"/>
+<text x="1419.0" y="785.0" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">1</text>
+<line x1="1162" y1="780" x2="1399.0" y2="780" stroke="#b85c00" stroke-width="2.5" marker-end="url(#km)"/>
+<text x="1281.5" y="771" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#b85c00">the LLM writes it, once</text>
+<text x="1281.5" y="801" text-anchor="middle" font-size="11" font-style="italic" fill="#041e42">it runs without the LLM</text>
+<text x="1128" y="830" font-size="13" fill="#041e42">Have the LLM write the code. Variation, tokens</text>
+<text x="1128" y="848" font-size="13" fill="#041e42">and dependence are paid once, when the</text>
+<text x="1128" y="866" font-size="13" fill="#041e42">code is written. The step then runs at the core:</text>
+<text x="1128" y="884" font-size="13" fill="#041e42">same output, no tokens, and no one else's</text>
+<text x="1128" y="902" font-size="13" fill="#041e42">switch.</text>
+<rect x="1467.0" y="718" width="343.0" height="202" rx="10" fill="#041e42"/>
+<circle cx="1501.0" cy="756" r="18" fill="#ff9100"/>
+<text x="1501.0" y="763" text-anchor="middle" font-size="19" font-weight="800" fill="#041e42">N</text>
+<text x="1531.0" y="752" font-size="15" font-weight="800" letter-spacing="1.5" fill="#ff9100">OFF THE DIAL</text>
+<text x="1531.0" y="771" font-size="13" font-weight="700" fill="#ffffff">Natural intelligence</text>
+<text x="1485.0" y="804" font-size="13" fill="#ffffff" fill-opacity="0.88">Variable like the rim, yet free like the core, and</text>
+<text x="1485.0" y="822" font-size="13" fill="#ffffff" fill-opacity="0.88">no one else holds its switch. It breaks the rule</text>
+<text x="1485.0" y="840" font-size="13" fill="#ffffff" fill-opacity="0.88">that the readings move together: it turns the</text>
+<text x="1485.0" y="858" font-size="13" fill="#ffffff" fill-opacity="0.88">dial, and it owns Ask and Act.</text>
+<text x="920" y="1098" text-anchor="middle" font-size="14" font-style="italic" fill="#041e42">A default setting, not a mandate: turn it per task and per risk, log it, and turn it back when the evidence says so.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 196" width="224" height="196" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="The sovereignty / vassalage dial: who can switch each step off">
+<title>The sovereignty / vassalage dial: who can switch each step off</title>
+
+<defs><linearGradient id="sv" x1="0" x2="1"><stop offset="0" stop-color="#041e42"/><stop offset=".5" stop-color="#8a6a52"/><stop offset="1" stop-color="#ff9100"/></linearGradient></defs>
+<text x="10" y="16" font-size="9.5" font-weight="800" fill="#041e42" text-anchor="start">SOVEREIGNTY</text>
+<text x="214" y="16" font-size="9.5" font-weight="800" fill="#b85c00" text-anchor="end">VASSALAGE</text>
+<text x="10" y="27" font-size="7.4" font-weight="500" fill="#5b6b80" text-anchor="start">you hold the switch</text>
+<text x="214" y="27" font-size="7.4" font-weight="500" fill="#5b6b80" text-anchor="end">someone else does</text>
+<rect x="10" y="36" width="204" height="12" rx="6" fill="url(#sv)"/>
+<circle cx="30" cy="42" r="4.2" fill="#fff" stroke="#041e42" stroke-width="2"/>
+<circle cx="62" cy="42" r="4.2" fill="#fff" stroke="#041e42" stroke-width="2"/>
+<circle cx="88" cy="42" r="4.2" fill="#fff" stroke="#3a3f55" stroke-width="2"/>
+<circle cx="140" cy="42" r="4.2" fill="#fff" stroke="#b27a3e" stroke-width="2"/>
+<circle cx="166" cy="42" r="4.2" fill="#fff" stroke="#ff9100" stroke-width="2"/>
+<circle cx="196" cy="42" r="4.2" fill="#fff" stroke="#ff9100" stroke-width="2"/>
+<path d="M112,31 V56" stroke="#d1342f" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="112" y="66" font-size="7.4" font-weight="800" fill="#d1342f" text-anchor="middle">THE SWITCH LINE</text>
+<circle cx="14" cy="81.4" r="2.6" fill="#041e42"/>
+<text x="20" y="84" font-size="7" font-weight="600" fill="#041e42" text-anchor="start">Code that runs alone</text>
+<circle cx="14" cy="97.4" r="2.6" fill="#041e42"/>
+<text x="20" y="100" font-size="7" font-weight="600" fill="#041e42" text-anchor="start">Open weights in house</text>
+<circle cx="14" cy="113.4" r="2.6" fill="#041e42"/>
+<text x="20" y="116" font-size="7" font-weight="600" fill="#041e42" text-anchor="start">A tested 2nd provider</text>
+<circle cx="210" cy="81.4" r="2.6" fill="#ff9100"/>
+<text x="204" y="84" font-size="7" font-weight="600" fill="#041e42" text-anchor="end">Foreign core SaaS</text>
+<circle cx="210" cy="97.4" r="2.6" fill="#ff9100"/>
+<text x="204" y="100" font-size="7" font-weight="600" fill="#041e42" text-anchor="end">Data under foreign law</text>
+<circle cx="210" cy="113.4" r="2.6" fill="#ff9100"/>
+<text x="204" y="116" font-size="7" font-weight="600" fill="#041e42" text-anchor="end">One provider, no exit</text>
+<rect x="8" y="138" width="208" height="50" rx="8" fill="#fff3e6" stroke="#edcba5" stroke-width="1.2"/>
+<text x="112" y="154" font-size="8.6" font-weight="800" fill="#041e42" text-anchor="middle">The switch-off test</text>
+<text x="112" y="167" font-size="8" font-weight="500" fill="#041e42" text-anchor="middle">If every rented model went dark</text>
+<text x="112" y="179" font-size="8" font-weight="500" fill="#041e42" text-anchor="middle">tomorrow, which steps would still run?</text>
+</svg>
