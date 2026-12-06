@@ -69,6 +69,12 @@ window.DA_RESOURCES = [
     page: "soundings.html#ch01",
   },
   {
+    id: "c01-forecastle", code: "0103", part: "I", where: "Chapter 1 · Face the VORTEX",
+    title: "Forecastle: Face the VORTEX", kind: "page",
+    blurb: "The Forecastle for Chapter 1 · Face the VORTEX, on the book website.",
+    page: "ta-corner.html#ch01",
+  },
+  {
     id: "c02-north-star", code: "0201", part: "I", where: "Chapter 2 · Follow the North Star",
     title: "The North Star", kind: "figure",
     blurb: "The North Star is a triple star: Time & Sustainability, Insight and Trigger to Action.",
