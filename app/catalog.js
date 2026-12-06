@@ -81,6 +81,12 @@ window.DA_RESOURCES = [
     page: "ta-corner.html#ch03",
   },
   {
+    id: "c03-lounge", code: "0303", part: "I", where: "Chapter 3 · Ask Bolder Questions",
+    title: "Navigators' Lounge: Bearings", kind: "page",
+    blurb: "The Navigators' Lounge for Part I, Bearings, on the book website.",
+    page: "navigators-lounge.html#bearings",
+  },
+  {
     id: "c04-swap", code: "0401", part: "I", where: "Chapter 4 · Swap the Matrix",
     title: "Explore, consolidate, repeat", kind: "figure",
     blurb: "The fishbowl (90, 5, 5, 0) to avoid, and the growth mindset that swaps between consolidation and exploration.",
