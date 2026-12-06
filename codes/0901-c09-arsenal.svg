@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 100" width="23.1mm" height="15mm" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="Barcode 0901">
+<title>Barcode 0901</title>
+<rect width="154" height="100" fill="#fff"/>
+<g fill="#041e42"><rect x="20" y="6" width="4" height="68"/><rect x="26" y="6" width="2" height="68"/><rect x="32" y="6" width="6" height="68"/><rect x="42" y="6" width="4" height="68"/><rect x="50" y="6" width="2" height="68"/><rect x="56" y="6" width="2" height="68"/><rect x="64" y="6" width="4" height="68"/><rect x="72" y="6" width="4" height="68"/><rect x="78" y="6" width="4" height="68"/><rect x="86" y="6" width="2" height="68"/><rect x="92" y="6" width="4" height="68"/><rect x="98" y="6" width="6" height="68"/><rect x="108" y="6" width="4" height="68"/><rect x="118" y="6" width="6" height="68"/><rect x="126" y="6" width="2" height="68"/><rect x="130" y="6" width="4" height="68"/></g>
+<circle cx="53.2" cy="87" r="5" fill="#fff" stroke="#ff9100" stroke-width="1.6"/><path d="M53.2,83 L54.800000000000004,87 L53.2,91 L51.6,87Z" fill="#041e42"/><path d="M53.2,83 L54.800000000000004,87 L51.6,87Z" fill="#ff9100"/><text x="81" y="91" text-anchor="middle" font-size="12" font-weight="700" fill="#041e42" letter-spacing="1.5">0901</text>
+</svg>

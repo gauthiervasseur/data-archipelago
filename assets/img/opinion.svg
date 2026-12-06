@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Personal opinion">
-<title>Personal opinion</title>
-<circle cx="23" cy="27" r="9.5" fill="#ffffff" stroke="#041e42" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M6,56 C6,44.5 13.5,39 23,39 C32.5,39 40,44.5 40,56 Z" fill="#ffffff" stroke="#041e42" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M40,6 H54 A5,5 0 0 1 59,11 V20 A5,5 0 0 1 54,25 H46 L39,31 L40.5,25 A5,5 0 0 1 35,20 V11 A5,5 0 0 1 40,6 Z" fill="#ff9100"/>
-<line x1="47" y1="10.5" x2="47" y2="17" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
-<circle cx="47" cy="21.2" r="1.9" fill="#ffffff"/>
-</svg>

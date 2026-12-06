@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Case study">
-<title>Case study</title>
-<path d="M23,21 V15.5 A3.5,3.5 0 0 1 26.5,12 H37.5 A3.5,3.5 0 0 1 41,15.5 V21" fill="none" stroke="#041e42" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="7" y="21" width="50" height="33" rx="7" fill="#ffffff" stroke="#041e42" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M7.5,35 H57" stroke="#041e42" stroke-width="2.6"/>
-<rect x="27" y="30" width="10" height="10" rx="2.4" fill="#ff9100"/>
-</svg>
