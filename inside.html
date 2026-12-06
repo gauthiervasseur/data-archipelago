@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Archipelago · Inside the Book</title>
+<meta name="description" content="Leaf through the first pages of Data Archipelago: the contents, the Prologue and Part I, Bearings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script src="assets/js/site.js" defer></script>
+<style>
+  /* Inside the Book page only (made by print/inside_site.py) */
+  .reader { background: var(--navy); color: var(--white); padding: 40px 0 56px; }
+  .reader .chapter-index a { background: transparent; color: var(--white); border-color: #2b4a75; }
+  .reader .chapter-index a:hover, .reader .chapter-index a[aria-current="true"] { border-color: var(--orange); color: var(--light-o); }
+  .spread { position: relative; display: flex; justify-content: center; align-items: stretch; margin: 26px auto 0; max-width: 1000px; perspective: 2000px; }
+  .leaf { flex: 0 1 50%; max-width: 500px; aspect-ratio: 6 / 9; background: #fbfaf7; position: relative; overflow: hidden; }
+  .leaf img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .leaf.l { border-radius: 4px 0 0 4px; box-shadow: -10px 14px 30px rgba(0,0,0,.35), inset -18px 0 24px -18px rgba(0,0,0,.35); }
+  .leaf.r { border-radius: 0 4px 4px 0; box-shadow: 10px 14px 30px rgba(0,0,0,.35), inset 18px 0 24px -18px rgba(0,0,0,.30); }
+  .leaf.empty { background: transparent; box-shadow: none; }
+  .spread.turn .leaf { animation: fade .35s ease; }
+  @keyframes fade { from { opacity: .35; } to { opacity: 1; } }
+  .controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 22px; flex-wrap: wrap; }
+  .controls button { font: 700 .95rem var(--font); min-height: 44px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--orange); background: var(--orange); color: var(--navy); cursor: pointer; }
+  .controls button:disabled { opacity: .35; cursor: default; }
+  .controls button:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
+  .controls .where { min-width: 150px; text-align: center; font-weight: 700; color: #dbe5f1; }
+  .controls input[type=range] { width: min(360px, 70vw); accent-color: var(--orange); }
+  .hint { text-align: center; color: #9fb3cc; font-size: .85rem; margin-top: 10px; }
+  .zone { position: absolute; top: 0; bottom: 0; width: 50%; cursor: pointer; }
+  .zone.prev { left: 0; } .zone.next { right: 0; }
+  @media (max-width: 700px) { .leaf { flex-basis: 100%; max-width: 440px; } .leaf.l { display: none; } .leaf.r { border-radius: 4px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Data Archipelago, home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0b2d5c"/><path d="M7 20c2-5 7-6 9-3s5 2 6-1 5-1 5 3-4 6-10 5-12-1-10-4z" fill="#ff9100"/><circle cx="11" cy="11" r="2.4" fill="#ffb24d"/><circle cx="25" cy="10" r="1.6" fill="#ffb24d"/><path d="M11 11 Q18 6 25 10" fill="none" stroke="#cfdfee" stroke-width="1.2" stroke-dasharray="2 2"/></svg>
+      Data Archipelago
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="inside.html" aria-current="page">Inside</a></li>
+      <li><a href="ta-corner.html">Forecastle</a></li>
+      <li><a href="navigators-lounge.html">Navigators' Lounge</a></li>
+      <li><a href="soundings.html">Soundings</a></li>
+      <li><a href="regatta.html">Regatta</a></li>
+      <li><a href="chart-room.html" class="lock">Chart Room</a></li>
+      <li><a href="author.html">The Author</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero hero-small on-dark">
+  <div class="wrap">
+    <span class="kicker">A first look</span>
+    <h1>Inside the Book</h1>
+    <p class="lede">Leaf through the first pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>, with its four chapters. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
+  </div>
+</section>
+
+<section class="reader" aria-label="Sample pages">
+  <div class="wrap">
+    <ul class="chapter-index" id="chips">
+        <li><a href="#p1" data-go="1">Contents</a></li>
+        <li><a href="#p5" data-go="5">Prologue</a></li>
+        <li><a href="#p13" data-go="13">Part I</a></li>
+        <li><a href="#p15" data-go="15">Chapter 1</a></li>
+        <li><a href="#p29" data-go="29">Chapter 2</a></li>
+        <li><a href="#p39" data-go="39">Chapter 3</a></li>
+        <li><a href="#p53" data-go="53">Chapter 4</a></li>
+    </ul>
+    <div class="spread" id="spread">
+      <div class="leaf l" id="left"><img alt="" id="limg"></div>
+      <div class="leaf r" id="right"><img alt="" id="rimg"></div>
+      <div class="zone prev" id="zprev" aria-hidden="true"></div>
+      <div class="zone next" id="znext" aria-hidden="true"></div>
+    </div>
+    <div class="controls">
+      <button type="button" id="prev" aria-label="Previous pages">‹ Previous</button>
+      <span class="where" id="where" aria-live="polite"></span>
+      <button type="button" id="next" aria-label="Next pages">Next ›</button>
+    </div>
+    <div class="controls"><input type="range" id="slider" min="1" max="57" value="1" aria-label="Go to page"></div>
+    <p class="hint">Use the arrow keys, click the edge of a page, or swipe on a phone.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid-2" style="align-items:center">
+    <div>
+      <span class="kicker">Read on</span>
+      <h2>The rest of the voyage</h2>
+      <p>Part II follows the TACTICAL loop, Part III the means to sail it, Part IV seven game changers, and Part V how to lead the crew. The barcodes printed in these pages open the companion app: try one with your phone.</p>
+      <div class="btn-row"><a class="btn ink" href="index.html#inside">What's inside the book</a><a class="btn" href="app/">Open the companion app</a></div>
+    </div>
+    <div class="figure flush"><img src="assets/img/book-voyage.svg" alt="The book's voyage: the Prologue and five parts, from bearings to leadership"></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Gauthier Vasseur · <em>Data Archipelago</em></div>
+    <nav aria-label="Footer">
+      <a href="index.html">Welcome</a>
+      <a href="inside.html">Inside the Book</a>
+      <a href="ta-corner.html">Forecastle</a>
+      <a href="navigators-lounge.html">Navigators' Lounge</a>
+      <a href="soundings.html">Soundings</a>
+      <a href="regatta.html">Regatta</a>
+      <a href="chart-room.html">Chart Room</a>
+      <a href="author.html">The Author</a>
+      <a href="app/">Companion app</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const N = 57;
+  const src = n => `assets/inside/page-${String(n).padStart(2, "0")}.webp`;
+  const $ = id => document.getElementById(id);
+  const phone = () => matchMedia("(max-width: 700px)").matches;
+  // book pages: odd numbers on the right, so a spread is (even, odd); page 1 opens alone on the right
+  let cur = 1;
+  const spreadOf = n => phone() ? [null, n] : (n % 2 ? [n - 1 || null, n] : [n, n + 1 <= N ? n + 1 : null]);
+  function show(n, anim = true) {
+    cur = Math.max(1, Math.min(N, n));
+    const [l, r] = spreadOf(cur);
+    for (const [side, p] of [["left", l], ["right", r]]) {
+      const leaf = $(side), img = leaf.querySelector("img");
+      leaf.classList.toggle("empty", !p);
+      if (p) { img.src = src(p); img.alt = `Page ${p}`; img.style.visibility = ""; } else { img.removeAttribute("src"); img.alt = ""; img.style.visibility = "hidden"; }
+    }
+    const shown = [l, r].filter(Boolean);
+    $("where").textContent = shown.length > 1 ? `Pages ${shown[0]}–${shown[1]} of ${N}` : `Page ${shown[0]} of ${N}`;
+    $("prev").disabled = (l || r) <= 1;
+    $("next").disabled = (r || l) >= N;
+    $("slider").value = cur;
+    document.querySelectorAll("#chips a").forEach(a => {
+      const g = +a.dataset.go, nextG = [...document.querySelectorAll("#chips a")].map(x => +x.dataset.go).filter(x => x > g)[0] || N + 1;
+      a.setAttribute("aria-current", cur >= g && cur < nextG ? "true" : "false");
+    });
+    if (anim) { const s = $("spread"); s.classList.remove("turn"); void s.offsetWidth; s.classList.add("turn"); }
+    history.replaceState(null, "", `#p${cur}`);
+    // preload the next spread
+    for (const p of spreadOf(Math.min(N, (r || l) + 1))) if (p) new Image().src = src(p);
+  }
+  const step = d => { const [l, r] = spreadOf(cur); show(d > 0 ? (r || l) + 1 : (l || r) - 1); };
+  $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
+  $("zprev").onclick = () => step(-1); $("znext").onclick = () => step(1);
+  $("slider").oninput = e => show(+e.target.value, false);
+  document.querySelectorAll("#chips a").forEach(a => a.onclick = e => { e.preventDefault(); show(+a.dataset.go); });
+  addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+  let x0 = null;
+  $("spread").addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
+  $("spread").addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); x0 = null; });
+  addEventListener("resize", () => show(cur, false));
+  const m = location.hash.match(/^#p(\d+)$/);
+  show(m ? +m[1] : 1, false);
+}
+</script>
+</body>
+</html>

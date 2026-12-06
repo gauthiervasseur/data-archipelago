@@ -61,20 +61,20 @@ p { margin: 0 0 1em; }
   border-bottom: 3px solid var(--orange);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 800; letter-spacing: .4px; }
+.brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; color: var(--white); text-decoration: none; font-weight: 800; letter-spacing: .4px; }
 .brand svg { flex: none; }
 .brand:hover { color: var(--light-o); }
-.nav { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.nav { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
 .nav a {
-  display: block; padding: 8px 12px; border-radius: 9px;
-  color: var(--white); text-decoration: none; font-weight: 600; font-size: .9rem;
+  display: block; padding: 8px 9px; border-radius: 9px; white-space: nowrap;
+  color: var(--white); text-decoration: none; font-weight: 600; font-size: .86rem;
 }
 .nav a:hover { background: var(--navy-2); color: var(--light-o); }
 .nav a[aria-current="page"] { color: var(--navy); background: var(--orange); }
 .nav .lock::before { content: "⚓ "; }
 .nav-toggle { display: none; background: none; border: 2px solid var(--light-o); color: var(--white); border-radius: 9px; padding: 6px 12px; font: 700 .9rem var(--font); cursor: pointer; }
 
-@media (max-width: 900px) {
+@media (max-width: 1040px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; top: 71px; left: 0; right: 0; flex-direction: column; background: var(--navy); padding: 10px 24px 18px; border-bottom: 3px solid var(--orange); }
   .nav.open { display: flex; }
