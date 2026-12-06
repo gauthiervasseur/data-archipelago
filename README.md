@@ -38,3 +38,7 @@ The sign-in form is a placeholder. GitHub Pages serves public files only, so rea
     python3 -m http.server 8000
 
 then open http://localhost:8000
+
+## After editing site.css or site.js
+
+Run `sh tools/stamp-assets.sh` before committing. It adds a fingerprint (`?v=…`) to the stylesheet and script links in every page, so visitors get the new version at once instead of a cached copy. The page builders (Inside, Regatta, Soundings) copy the stamp from index.html.
