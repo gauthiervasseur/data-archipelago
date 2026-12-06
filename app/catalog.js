@@ -88,8 +88,8 @@ window.DA_RESOURCES = [
   },
   {
     id: "c03-ta-corner", code: "0302", part: "I", where: "Chapter 3 · Ask Bolder Questions",
-    title: "TA Corner: Ask Bolder Questions", kind: "page",
-    blurb: "The teaching assistant's exercise for Chapter 3, on the book website.",
+    title: "Forecastle: Ask Bolder Questions", kind: "page",
+    blurb: "The Forecastle for Chapter 3: the teaching assistant's exercise, on the book website.",
     page: "ta-corner.html#ch03",
   },
   {
@@ -112,8 +112,8 @@ window.DA_RESOURCES = [
   },
   {
     id: "c05-ta-corner", code: "0502", part: "II", where: "Chapter 5 · Think TACTICALly",
-    title: "TA Corner: Think TACTICALly", kind: "page",
-    blurb: "The TA Corner for Chapter 5 · Think TACTICALly, on the book website.",
+    title: "Forecastle: Think TACTICALly", kind: "page",
+    blurb: "The Forecastle for Chapter 5 · Think TACTICALly, on the book website.",
     page: "ta-corner.html#ch05",
   },
   {
