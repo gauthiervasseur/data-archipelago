@@ -167,7 +167,7 @@ window.DA_RESOURCES = [
   {
     id: "c04-fc-when-a-generous-expert-speaks-st", code: "0402", part: "I", where: "Chapter 4 · Swap the Matrix",
     title: "Forecastle: When a Generous Expert Speaks, Stop Talking", kind: "page",
-    blurb: "Gauthier Vasseur, teaching assistant, in the Forecastle.",
+    blurb: "Gauthier Vasseur, captain, in the Forecastle.",
     page: "ta-corner.html#ch04-when-a-generous-expert-speaks-st",
   },
 ];
