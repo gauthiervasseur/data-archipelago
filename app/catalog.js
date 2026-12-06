@@ -63,10 +63,22 @@ window.DA_RESOURCES = [
     figure: "figures/vortex.svg",
   },
   {
+    id: "c01-soundings", code: "0102", part: "I", where: "Chapter 1 · Face the VORTEX",
+    title: "Soundings: Face the VORTEX", kind: "page",
+    blurb: "The Soundings for Chapter 1 · Face the VORTEX, on the book website.",
+    page: "soundings.html#ch01",
+  },
+  {
     id: "c02-north-star", code: "0201", part: "I", where: "Chapter 2 · Follow the North Star",
     title: "The North Star", kind: "figure",
     blurb: "The North Star is a triple star: Time & Sustainability, Insight and Trigger to Action.",
     figure: "figures/north-star-v04.svg",
+  },
+  {
+    id: "c02-soundings", code: "0202", part: "I", where: "Chapter 2 · Follow the North Star",
+    title: "Soundings: Follow the North Star", kind: "page",
+    blurb: "The Soundings for Chapter 2 · Follow the North Star, on the book website.",
+    page: "soundings.html#ch02",
   },
   {
     id: "c03-quadrants", code: "0301", part: "I", where: "Chapter 3 · Ask Bolder Questions",
