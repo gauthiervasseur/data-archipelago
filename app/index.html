@@ -233,9 +233,28 @@
 <script>
 (() => {
   const C = { navy: "#041e42", orange: "#ff9100", light: "#ffb24d", cream: "#fff3e6", creamS: "#edcba5", grey: "#5b6b80", greyL: "#c9d1db", wave: "#cfdfee" };
-  const RES = window.DA_RESOURCES || [], PARTS = window.DA_PARTS || [];
-  const byId = Object.fromEntries(RES.map(r => [r.id, r]));
-  const byCode = Object.fromEntries(RES.filter(r => r.code).map(r => [String(r.code).toLowerCase(), r]));
+  let RES = window.DA_RESOURCES || [];
+  const PARTS = window.DA_PARTS || [];
+  let byId = {}, byCode = {};
+  function index() {
+    byId = Object.fromEntries(RES.map(r => [r.id, r]));
+    byCode = Object.fromEntries(RES.filter(r => r.code).map(r => [String(r.code).toLowerCase(), r]));
+  }
+  index();
+  // New barcodes are added to the catalog after the app was installed (or while it sits open):
+  // before saying "not on the map", fetch the latest catalog from the site.
+  async function refreshCatalog() {
+    try {
+      const res = await fetch("catalog.js", { cache: "no-store" });
+      if (!res.ok) return false;
+      const w = {};
+      new Function("window", await res.text())(w);
+      if (!Array.isArray(w.DA_RESOURCES)) return false;
+      RES = window.DA_RESOURCES = w.DA_RESOURCES;
+      index(); render();
+      return true;
+    } catch (e) { return false; }
+  }
   const $ = id => document.getElementById(id);
   const KEY = "da-logbook-v1";
 
@@ -390,8 +409,9 @@
     id = id && id.toLowerCase();
     return { text, id, res: id ? (byCode[id] || byId[id]) : null };
   }
-  function land(raw) {
+  async function land(raw, retried) {
     const { text, id, res } = resolve(raw);
+    if (!res && id && !retried && await refreshCatalog()) return land(raw, true);
     if (res) {
       const isNew = !log[res.id];
       if (isNew) { log[res.id] = Date.now(); save(); render(); }
@@ -511,7 +531,7 @@
   document.addEventListener("visibilitychange", () => { if (document.hidden && scanning) stopScan(); });
   addEventListener("keydown", e => { if (e.key === "Escape") { stopScan(); closeSheet(); } });
 
-  drawHero(); render();
+  drawHero(); render(); refreshCatalog();
 
   // A code scanned with the phone's own camera opens the companion with ?r=<id>
   const q = new URLSearchParams(location.search).get("r");
