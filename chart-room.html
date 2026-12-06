@@ -59,37 +59,12 @@
 
     <div class="card white">
       <span class="kicker">Sign in</span>
-      <h2>Welcome back aboard</h2>
-      <form class="form" id="login-form" autocomplete="on">
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" autocomplete="username" required>
-        <label for="password">Password</label>
-        <input id="password" name="password" type="password" autocomplete="current-password" required>
-        <button class="btn ink" type="submit">Enter the Chart Room</button>
-        <p class="small" style="margin-top:16px">No account yet? <a href="#subscribe">Subscribe</a> · <a href="#">Forgot your password?</a></p>
-        <div class="form-msg" id="login-msg" role="status">Subscriber access opens with the book's launch. Thank you for your patience!</div>
-      </form>
+      <h2>Welcome aboard</h2>
+      <p>The Chart Room opens with the password printed in your copy of <em>Data Archipelago</em>. Once inside, you stay signed in for 30 days on that device.</p>
+      <div class="btn-row"><a class="btn ink" href="https://chart.data-archipelago.com/">Enter the Chart Room</a></div>
     </div>
   </div>
 </section>
-
-<section id="subscribe">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">Subscribe</span>
-      <h2>Get your chart</h2>
-      <p>Subscriptions open with the book's launch. Readers of the book will find their access details inside.</p>
-    </div>
-  </div>
-</section>
-
-<script>
-  // Placeholder: no real authentication yet. Replace with the hosting provider's sign-in.
-  document.getElementById("login-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    document.getElementById("login-msg").classList.add("show");
-  });
-</script>
 
 </main>
 
