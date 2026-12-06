@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
    (add ?news-preview to a page URL to see it without sending anything).
    ------------------------------------------------------------------ */
 const NEWS = {
-  action: "",             // e.g. "https://buttondown.com/api/emails/embed-subscribe/<username>"
+  action: "https://buttondown.com/api/emails/embed-subscribe/data-archipelago",
   field: "email",         // the email field name the service expects
   popupAfterMs: 120000,   // time on the site (all pages together) before the pop-up
   snoozeDays: 30,         // after "No thanks", wait this long before asking again
