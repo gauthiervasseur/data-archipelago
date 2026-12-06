@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Archipelago · Soundings</title>
+<meta name="description" content="Every source behind the book, chapter by chapter, with links to the original studies and articles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script src="assets/js/site.js" defer></script>
+<style>
+  /* Soundings page only (made by companion-app/tools/make-soundings.mjs) */
+  .depth { background: var(--white); border: 1px solid var(--wave); border-radius: var(--radius); padding: 26px 28px 18px; margin: 0 0 22px; scroll-margin-top: 90px; }
+  .depth:target { border-color: var(--orange); box-shadow: 0 0 0 3px var(--peach); }
+  .depth .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .depth h2 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); margin: 0 0 14px; }
+  .soundings { list-style: none; margin: 0; padding: 0; }
+  .sounding { display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--sky); scroll-margin-top: 90px; }
+  .sounding:target { background: var(--cream); border-radius: 8px; }
+  .sounding .num { width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: var(--white); font-weight: 800; font-size: .85rem; display: grid; place-items: center; }
+  .sounding p { margin: 0 0 6px; line-height: 1.55; overflow-wrap: anywhere; }
+  .sounding p a { color: var(--navy); text-decoration-color: var(--orange); }
+  .sounding .open { font-weight: 700; font-size: .88rem; color: var(--orange-d, #b85c00); text-decoration: none; }
+  .sounding .open:hover { text-decoration: underline; }
+  .sounding .nolink { font-size: .82rem; color: var(--grey); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Data Archipelago, home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0b2d5c"/><path d="M7 20c2-5 7-6 9-3s5 2 6-1 5-1 5 3-4 6-10 5-12-1-10-4z" fill="#ff9100"/><circle cx="11" cy="11" r="2.4" fill="#ffb24d"/><circle cx="25" cy="10" r="1.6" fill="#ffb24d"/><path d="M11 11 Q18 6 25 10" fill="none" stroke="#cfdfee" stroke-width="1.2" stroke-dasharray="2 2"/></svg>
+      Data Archipelago
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="ta-corner.html">TA Corner</a></li>
+      <li><a href="navigators-lounge.html">Navigators' Lounge</a></li>
+      <li><a href="soundings.html" aria-current="page">Soundings</a></li>
+      <li><a href="chart-room.html" class="lock">Chart Room</a></li>
+      <li><a href="author.html">The Author</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero hero-small on-dark">
+  <div class="wrap">
+    <span class="kicker">Barcodes lead here</span>
+    <h1>Soundings</h1>
+    <p class="lede">Sailors take soundings to measure the depth under the keel and check where they really are. These are the book's soundings: every study, report and article behind its claims, chapter by chapter, with a link to the original.</p>
+  </div>
+</section>
+
+<section class="sea">
+  <div class="wrap">
+    <span class="kicker">Jump to a chapter</span>
+    <ul class="chapter-index">
+      <li><a href="#ch01">1 · Face the VORTEX</a></li>
+      <li><a href="#ch02">2 · Follow the North Star</a></li>
+    </ul>
+
+    <article class="depth" id="ch01">
+      <div class="meta"><span class="pill">Chapter 1</span><span class="pill grey">10 sources</span></div>
+      <h2>Face the VORTEX</h2>
+      <ol class="soundings">
+        <li class="sounding" id="lecun-vivatech"><span class="num">1</span><div class="txt"><p>Yann LeCun at the VivaTech Conference in Paris, reported by <em>The AI Innovator</em> (June 2026).</p><span class="nolink">Note, no link</span></div></li>
+        <li class="sounding" id="mit-nanda"><span class="num">2</span><div class="txt"><p>Aditya Challapally, Chris Pease, Ramesh Raskar and Pradyumna Chari, <em>The GenAI Divide: State of AI in Business 2025</em>, MIT Media Lab, Project NANDA (August 2025, v0.1), <a href="https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf" target="_blank" rel="noopener">mlq.ai</a>.</p><a class="open" href="https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="gartner-30"><span class="num">3</span><div class="txt"><p>Gartner, &quot;Gartner Predicts 30% of Generative AI Projects Will Be Abandoned After Proof of Concept by End of 2025&quot;, press release (July 29, 2024), <a href="https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025" target="_blank" rel="noopener">gartner.com</a>.</p><a class="open" href="https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="gartner-50"><span class="num">4</span><div class="txt"><p>Arun Chandrasekaran, &quot;Why Half of GenAI Projects Fail: Avoid These 5 Common Mistakes&quot;, Gartner (January 26, 2026), <a href="https://www.gartner.com/en/articles/genai-project-failure" target="_blank" rel="noopener">gartner.com</a>.</p><a class="open" href="https://www.gartner.com/en/articles/genai-project-failure" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="gartner-60"><span class="num">5</span><div class="txt"><p>Gartner, &quot;Lack of AI-Ready Data Puts AI Projects at Risk&quot;, press release based on a survey of 1,203 data leaders (February 26, 2025), <a href="https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk" target="_blank" rel="noopener">gartner.com</a>.</p><a class="open" href="https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="idc-88"><span class="num">6</span><div class="txt"><p>IDC, <em>CIO Playbook 2025: It's Time for AI-nomics</em>, commissioned by Lenovo (February 2025), reported by Evan Schuman in <em>CIO.com</em> (March 25, 2025), <a href="https://www.cio.com/article/3850763/88-of-ai-pilots-fail-to-reach-production-but-thats-not-all-on-it.html" target="_blank" rel="noopener">cio.com</a>.</p><a class="open" href="https://www.cio.com/article/3850763/88-of-ai-pilots-fail-to-reach-production-but-thats-not-all-on-it.html" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="bcg-gap"><span class="num">7</span><div class="txt"><p>Boston Consulting Group, <em>The Widening AI Value Gap: Build for the Future 2025 Global Study</em> (September 30, 2025), <a href="https://www.bcg.com/publications/2025/are-you-generating-value-from-ai-the-widening-gap" target="_blank" rel="noopener">bcg.com</a>.</p><a class="open" href="https://www.bcg.com/publications/2025/are-you-generating-value-from-ai-the-widening-gap" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="rand"><span class="num">8</span><div class="txt"><p>James Ryseff, Brandon F. De Bruhl and Sydne J. Newberry, <em>The Root Causes of Failure for Artificial Intelligence Projects and How They Can Succeed: Avoiding the Anti-Patterns of AI</em>, RAND Corporation, RR-A2680-1 (August 13, 2024), <a href="https://www.rand.org/pubs/research_reports/RRA2680-1.html" target="_blank" rel="noopener">rand.org</a>. The &quot;more than 80%&quot; estimate is quoted by RAND from a 2022 <em>Fortune</em> article, not measured by RAND.</p><a class="open" href="https://www.rand.org/pubs/research_reports/RRA2680-1.html" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="sp-global"><span class="num">9</span><div class="txt"><p>S&amp;P Global Market Intelligence, &quot;AI experiences rapid adoption, but with mixed outcomes: highlights from VotE: AI &amp; Machine Learning&quot; (2025), <a href="https://www.spglobal.com/market-intelligence/en/news-insights/research/ai-experiences-rapid-adoption-but-with-mixed-outcomes-highlights-from-vote-ai-machine-learning" target="_blank" rel="noopener">spglobal.com</a>; reported by Lindsey Wilkinson, &quot;AI project failure rates are on the rise: report&quot;, <em>CIO Dive</em> (March 14, 2025), <a href="https://www.ciodive.com/news/AI-project-fail-data-SPGlobal/742590/" target="_blank" rel="noopener">ciodive.com</a>.</p><a class="open" href="https://www.spglobal.com/market-intelligence/en/news-insights/research/ai-experiences-rapid-adoption-but-with-mixed-outcomes-highlights-from-vote-ai-machine-learning" target="_blank" rel="noopener">Open the source ↗</a></div></li>
+        <li class="sounding" id="greenit-ai"><span class="num">10</span><div class="txt"><p>GreenIT (France, 2025–2026) estimates that, factoring in hardware manufacturing (Scope 3) alongside electricity, global AI generated 99 million tonnes of CO₂e in 2025 (comparable to Belgium's national emissions), and forecasts that this could grow more than sixfold, to 636 million tonnes, by 2030 if grid carbon intensity remains unchanged.</p><span class="nolink">Note, no link</span></div></li>
+      </ol>
+    </article>
+
+    <article class="depth" id="ch02">
+      <div class="meta"><span class="pill">Chapter 2</span><span class="pill grey">1 source</span></div>
+      <h2>Follow the North Star</h2>
+      <ol class="soundings">
+        <li class="sounding" id="gemba"><span class="num">1</span><div class="txt"><p>Gemba (現場, pronounced gem-bah) is a Japanese business term meaning &quot;the actual place&quot;: where value is created and work happens, as opposed to a conference room or an executive office. Leaders go to the front line to observe processes, ask questions and spot bottlenecks firsthand, rather than relying only on reports and metrics.</p><span class="nolink">Note, no link</span></div></li>
+      </ol>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Gauthier Vasseur · <em>Data Archipelago</em></div>
+    <nav aria-label="Footer">
+      <a href="index.html">Welcome</a>
+      <a href="ta-corner.html">TA Corner</a>
+      <a href="navigators-lounge.html">Navigators' Lounge</a>
+      <a href="soundings.html">Soundings</a>
+      <a href="chart-room.html">Chart Room</a>
+      <a href="author.html">The Author</a>
+      <a href="app/">Companion app</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
