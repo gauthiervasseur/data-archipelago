@@ -38,9 +38,9 @@
 <text x="194" y="141" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">how does a decision get made?</text>
 <rect x="185" y="155" width="158" height="46" rx="8" fill="#fff3e6" stroke="#edcba5" stroke-width="1.2"/>
 <text x="194" y="170" font-size="9" font-weight="800" fill="#b85c00" text-anchor="start">5</text>
-<text x="205" y="170" font-size="10.5" font-weight="800" fill="#041e42" text-anchor="start">D / P DIAL</text>
-<text x="194" y="182" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">Deterministic or probabilistic,</text>
-<text x="194" y="192" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">task by task?</text>
+<text x="205" y="170" font-size="10.5" font-weight="800" fill="#041e42" text-anchor="start">D / P &amp; S / V DIALS</text>
+<text x="194" y="182" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">Deterministic or probabilistic?</text>
+<text x="194" y="192" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">Sovereign or vassal? Task by task.</text>
 <rect x="185" y="206" width="158" height="46" rx="8" fill="#fff" stroke="#ff9100" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text x="194" y="221" font-size="10.5" font-weight="800" fill="#041e42" text-anchor="start">THE TWO A's</text>
 <text x="194" y="233" font-size="8.3" font-weight="500" fill="#5b6b80" text-anchor="start">Ask and Act stay human: the</text>
