@@ -302,3 +302,4 @@ ul.ticks li::before {
 .news-close:hover { background: var(--grey-bg); color: var(--navy); }
 .news-later { display: block; margin: 14px auto 0; border: 0; background: none; color: var(--grey); font: 600 .85rem var(--font); text-decoration: underline; cursor: pointer; }
 .news-later:hover { color: var(--navy); }
+.trailer { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: var(--navy); }
