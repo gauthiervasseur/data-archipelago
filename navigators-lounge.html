@@ -76,6 +76,34 @@
       </div>
     </article>
 
+    <article class="note" id="ml-how">
+      <div class="icon"><img src="assets/img/research.svg" alt=""></div>
+      <div class="body">
+        <div class="meta"><span class="pill">Part II · The Loop</span><span class="pill grey">Explainer</span></div>
+        <h3>How a machine learns</h3>
+        <p>Machine learning is advanced predictive analytics. We give the machine past examples. For each one, the features (what we knew at the time: a customer's tenure, purchases, complaints) and the target (what actually happened: did the customer leave?).</p>
+        <p><strong>Training</strong>: the machine looks for the patterns that link the features to the target. <strong>Testing</strong>: we keep part of the past examples aside, hide their target, and check whether the machine finds it. Only then does it produce inferences (predictions) on new features it has never seen.</p>
+        <p>The machine only knows the past it was shown. If that past is biased, incomplete or no longer like today, its predictions will be too. That is why the steps before and after training matter more than the training itself.</p>
+        <p class="byline">Gauthier Vasseur, <em>Data Archipelago</em>, Chapter 5</p>
+      </div>
+    </article>
+
+    <article class="note" id="ml-metrics">
+      <div class="icon"><img src="assets/img/research.svg" alt=""></div>
+      <div class="body">
+        <div class="meta"><span class="pill">Part II · The Loop</span><span class="pill grey">Explainer</span></div>
+        <h3>How to read a model's score</h3>
+        <p>Once a model is trained (see <a href="#ml-how">How a machine learns</a>), the business has to read its metrics before acting on its predictions. Three of them come up first:</p>
+        <ul>
+          <li><strong>Mean absolute error</strong>: when the model predicts a number (a sales volume, a delay, a price), how far off it is on average, in the same unit. An error of 3 days on a delivery forecast means the model misses by 3 days on average.</li>
+          <li><strong>False positive</strong>: the model says yes, reality says no. A loyal customer is flagged as about to leave.</li>
+          <li><strong>False negative</strong>: the model says no, reality says yes. A customer leaves without ever being flagged.</li>
+        </ul>
+        <p>Which error costs more is a business decision, not a technical one. That is why the people who will act on the predictions must review the metrics before deployment.</p>
+        <p class="byline">Gauthier Vasseur, <em>Data Archipelago</em>, Chapter 5</p>
+      </div>
+    </article>
+
     <article class="note" id="means">
       <div class="icon"><img src="assets/img/practitioner.svg" alt=""></div>
       <div class="body">
