@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 254" width="872" height="254" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="The book as a voyage: prologue, five parts and ten frameworks, epilogue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 268.7" width="872" height="268.7" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="The book as a voyage: prologue, five parts and ten frameworks, epilogue">
 <title>The book as a voyage: prologue, five parts and ten frameworks, epilogue</title>
 <rect width="872" height="96" rx="12" fill="#eef4fa"/>
 <path d="M419,64 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M529,77 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M494,76 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M39,46 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M624,58 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M597,22 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M320,31 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M368,53 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M28,29 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/><path d="M199,75 q5,-4 10,0 t10,0" fill="none" stroke="#cfdfee" stroke-width="1.4" stroke-linecap="round"/>
@@ -96,4 +96,5 @@
 <text x="538" y="233" font-size="8.3" font-weight="500" fill="#041e42" text-anchor="start">Align without forcing, for an</text>
 <text x="538" y="243" font-size="8.3" font-weight="500" fill="#041e42" text-anchor="start">ethical, human world. Do good.</text>
 </g>
+<text id="copyright" x="865" y="263.996" font-size="7" font-weight="500" fill="#5b6b80" text-anchor="end" letter-spacing=".2">© 2026 Gauthier Vasseur</text>
 </svg>

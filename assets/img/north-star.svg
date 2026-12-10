@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 196" width="224" height="196" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="The North Star is a triple star: Time, Insight and Trigger to Action">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 207.6" width="224" height="207.6" font-family="Montserrat, Arial, sans-serif" role="img" aria-label="The North Star is a triple star: Time, Insight and Trigger to Action">
 <title>The North Star is a triple star: Time, Insight and Trigger to Action</title>
-<rect width="224" height="196" rx="10" fill="#041e42"/>
+<rect width="224" height="207.6" rx="10" fill="#041e42"/>
 <circle cx="104" cy="81" r="0.6" fill="#fff" opacity="0.55"/>
 <circle cx="9" cy="98" r="1.2" fill="#fff" opacity="0.28"/>
 <circle cx="123" cy="114" r="0.5" fill="#fff" opacity="0.38"/>
@@ -38,4 +38,5 @@
 <text x="118" y="138" font-size="9.5" font-weight="800" fill="#ff9100" text-anchor="start">TO ACTION</text>
 <text x="12" y="168" font-size="8.5" font-weight="500" fill="#fff" text-anchor="start">Did it buy time? Did it bring insight?</text>
 <text x="12" y="181" font-size="8.5" font-weight="500" fill="#fff" text-anchor="start">Did it trigger action? If not, why do it?</text>
+<text id="copyright" x="218.5" y="203.888" font-size="5.5" font-weight="500" fill="#5b6b80" text-anchor="end" letter-spacing=".2">© 2026 Gauthier Vasseur</text>
 </svg>

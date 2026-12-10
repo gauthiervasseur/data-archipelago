@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1120" width="1840" height="1120" font-family="Montserrat, Arial, sans-serif">
-<rect width="1840" height="1120" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1155.1" width="1840" height="1155.1" font-family="Montserrat, Arial, sans-serif">
+<rect width="1840" height="1155.1" fill="#ffffff"/>
 <defs>
 <pattern id="h1" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#041e42" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#041e42" stroke-width="3.4"/></pattern>
 <pattern id="h2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3d6bb3" fill-opacity="0.18"/><line x1="0" y1="0" x2="0" y2="8" stroke="#3d6bb3" stroke-width="3.4"/></pattern>
@@ -320,4 +320,5 @@
 <text x="1485.0" y="840" font-size="13" fill="#ffffff" fill-opacity="0.88">that the readings move together: it turns the</text>
 <text x="1485.0" y="858" font-size="13" fill="#ffffff" fill-opacity="0.88">dial, and it owns Ask and Act.</text>
 <text x="920" y="1098" text-anchor="middle" font-size="14" font-style="italic" fill="#041e42">A default setting, not a mandate: turn it per task and per risk, log it, and turn it back when the evidence says so.</text>
+<text id="copyright" x="1823.3" y="1143.87" font-size="16.7" font-weight="500" fill="#5b6b80" text-anchor="end" letter-spacing=".2">© 2026 Gauthier Vasseur</text>
 </svg>
