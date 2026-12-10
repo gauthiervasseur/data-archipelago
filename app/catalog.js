@@ -170,4 +170,16 @@ window.DA_RESOURCES = [
     blurb: "Gauthier Vasseur, captain, in the Forecastle.",
     page: "ta-corner.html#ch04-when-a-generous-expert-speaks-st",
   },
+  {
+    id: "c05-navigators-lounge-ml-met", code: "0504", part: "II", where: "Chapter 5 · Think TACTICALly",
+    title: "Navigators' Lounge · ML metrics: Think TACTICALly", kind: "page",
+    blurb: "The Navigators' Lounge · ML metrics for Chapter 5 · Think TACTICALly, on the book website.",
+    page: "navigators-lounge.html#ml-metrics",
+  },
+  {
+    id: "c05-navigators-lounge-how-ml", code: "0505", part: "II", where: "Chapter 5 · Think TACTICALly",
+    title: "Navigators' Lounge · How ML works: Think TACTICALly", kind: "page",
+    blurb: "The Navigators' Lounge · How ML works for Chapter 5 · Think TACTICALly, on the book website.",
+    page: "navigators-lounge.html#ml-how",
+  },
 ];
