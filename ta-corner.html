@@ -171,6 +171,21 @@
       </div>
     </article>
 
+    <article class="note" id="ch02-intrinsic-data-quality-four-chec">
+      <div class="icon"><img src="assets/img/research.svg" alt=""></div>
+      <div class="body">
+        <div class="meta"><span class="pill">Chapter 2 · Follow the North Star</span><span class="pill grey">Go further</span></div>
+        <h3>Intrinsic Data Quality: Four Checks Before Any Insight</h3>
+        <p>Before we ask whether data answers our question, we can check whether it holds up on its own. That is intrinsic quality, and it comes down to four checks.</p>
+        <p><em>Type.</em> Each field holds the kind of value it claims: numbers as numbers, dates as dates, text as text. A revenue column stored as text sorts 100 before 9 and refuses to add up.</p>
+        <p><em>Format.</em> The same kind of value is written the same way everywhere: one date convention, one decimal separator, one unit, one currency. Mix 03/04 and 04/03 in one column, and March silently becomes April.</p>
+        <p><em>Values.</em> Each value is plausible and complete: within its expected range, taken from the agreed list when there is one, and present when it is required. Negative quantities, 140-year-old customers, empty IDs and duplicate rows are the usual suspects.</p>
+        <p><em>Master data.</em> The shared reference lists (customers, products, suppliers, accounts, sites) exist once, with one key each. When the same customer is spelled three ways in three systems, every join and every total goes wrong, and no dashboard can fix it downstream.</p>
+        <p>None of these checks needs heavy tools. A quick profile of each column (types, distinct values, minimum and maximum, blanks) shows where to look, and a language model can write that profiling code for us. Then fix each problem once: at the source when we can, otherwise in one shared preparation step that every report reuses, and tell the source's owner.</p>
+        <p class="byline">Gauthier Vasseur, captain</p>
+      </div>
+    </article>
+
     <article class="note" id="ch03">
       <div class="icon"><img src="assets/img/case-study.svg" alt=""></div>
       <div class="body">

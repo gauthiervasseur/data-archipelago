@@ -182,4 +182,10 @@ window.DA_RESOURCES = [
     blurb: "The Navigators' Lounge · How ML works for Chapter 5 · Think TACTICALly, on the book website.",
     page: "navigators-lounge.html#ml-how",
   },
+  {
+    id: "c02-fc-intrinsic-data-quality-four-chec", code: "0204", part: "I", where: "Chapter 2 · Follow the North Star",
+    title: "Forecastle: Intrinsic Data Quality: Four Checks Before Any Insight", kind: "page",
+    blurb: "Gauthier Vasseur, captain, in the Forecastle.",
+    page: "ta-corner.html#ch02-intrinsic-data-quality-four-chec",
+  },
 ];
