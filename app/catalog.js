@@ -188,4 +188,10 @@ window.DA_RESOURCES = [
     blurb: "Gauthier Vasseur, captain, in the Forecastle.",
     page: "ta-corner.html#ch02-intrinsic-data-quality-four-chec",
   },
+  {
+    id: "c06-fc-when-sources-don-t-match-normali", code: "0601", part: "II", where: "Chapter 6 · Physiognomy of the TACTICAL Steps",
+    title: "Forecastle: When Sources Don't Match: Normalize, Then Reconcile", kind: "page",
+    blurb: "Gauthier Vasseur, captain, in the Forecastle.",
+    page: "ta-corner.html#ch06-when-sources-don-t-match-normali",
+  },
 ];

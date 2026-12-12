@@ -137,6 +137,7 @@
       <li><a href="#ch03">3 · Bolder questions</a></li>
       <li><a href="#ch04-when-a-generous-expert-speaks-st">4 · Swap the</a></li>
       <li><a href="#ch05">5 · TACTICAL</a></li>
+      <li><a href="#ch06-when-sources-don-t-match-normali">6 · Physiognomy of</a></li>
       <li><a href="#ch07">7 · D / P dial</a></li>
       <li><a href="#ch10">10 · FAIR</a></li>
     </ul>
@@ -215,6 +216,21 @@
         <h3>[Title of the snippet]</h3>
         <p>[One real decision walked through the eight steps, from Think to Learn.]</p>
         <p class="byline">[TA name], teaching assistant</p>
+      </div>
+    </article>
+
+    <article class="note" id="ch06-when-sources-don-t-match-normali">
+      <div class="icon"><img src="assets/img/research.svg" alt=""></div>
+      <div class="body">
+        <div class="meta"><span class="pill">Chapter 6 · Physiognomy of the TACTICAL Steps</span><span class="pill grey">Go further</span></div>
+        <h3>When Sources Don't Match: Normalize, Then Reconcile</h3>
+        <p>Data from several sources rarely lines up. Some differences are easy to fix with code; others are not.</p>
+        <p><em>Normalize.</em> Logical rules, written by hand or with the help of generative AI, bring every source to the same types, units and formats: numbers converted to the same unit, dates forced into one pattern (yyyy-mm or dd/mm/yyyy, not a mix of both), leading and trailing spaces removed so identical text strings match, and data aggregated to the same level of granularity (by country, by customer...).</p>
+        <p><em>Same value, different codes.</em> One city appears as New York, NY-NY, Nouvelle York or Nova York. A program only catches the variants someone listed.</p>
+        <p><em>Different grouping rules.</em> An education level is coded K-12 / College in one dataset, undergraduate / graduate / PhD in another, and as the exact name of the latest diploma in a third. Merging them is very complex, or limited to the lowest common denominator.</p>
+        <p><em>Different identifiers.</em> The same client or employee carries a different ID in each source, so the records can't be joined directly. Fuzzy matching, which pairs records by the similarity of their attributes, can bridge the gap, but it is tricky and risky: under-matching splits one person in two, over-matching merges two people into one. With patients, employees or clients, the consequences are real.</p>
+        <p><em>The lasting fix.</em> Master Data Management: rules that define, structure and describe the shared data behind our metrics, so every source follows the same standards. A rule only helps if it is not only defined but also applied, enforced and checked.</p>
+        <p class="byline">Gauthier Vasseur, captain</p>
       </div>
     </article>
 
