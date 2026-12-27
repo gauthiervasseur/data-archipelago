@@ -41,8 +41,8 @@ window.DA_RESOURCES = [
   {
     id: "w-voyage", code: "0001", part: "P", where: "Welcome",
     title: "The voyage at a glance", kind: "figure",
-    blurb: "The book as a voyage: prologue, five parts and twenty-two chapters, epilogue.",
-    figure: "figures/book-voyage-v04.svg",
+    blurb: "The book as a voyage: prologue, five parts and twenty-three chapters, epilogue.",
+    figure: "figures/book-voyage-v05.svg",
   },
   {
     id: "p-fortresses", code: "0002", part: "P", where: "Prologue · From Fortresses to Archipelagos",
