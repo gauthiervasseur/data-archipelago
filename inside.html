@@ -63,7 +63,7 @@
   <div class="wrap">
     <span class="kicker">A first look</span>
     <h1>Inside the Book</h1>
-    <p class="lede">Leaf through a selection of 13 pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
+    <p class="lede">Leaf through a selection of 12 pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
   </div>
 </section>
 
@@ -125,7 +125,7 @@
 
 <script>
 {
-  const SPREADS = [[null, 1], [4, 5], [12, 13], [16, 17], [28, 29], [40, 41], [42, 43]];          // [left page, right page]; null = no page on that side
+  const SPREADS = [[null, 1], [4, 5], [12, 13], [16, 17], [null, 29], [40, 41], [42, 43]];          // [left page, right page]; null = no page on that side
   const src = n => `assets/inside/page-${String(n).padStart(2, "0")}.webp`;
   const $ = id => document.getElementById(id);
   const phone = () => matchMedia("(max-width: 700px)").matches;
