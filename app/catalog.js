@@ -190,7 +190,7 @@ window.DA_RESOURCES = [
   },
   {
     id: "c02-fc-intrinsic-data-quality-four-chec", code: "0204", part: "I", where: "Chapter 2 · Follow the North Star",
-    title: "Forecastle: Intrinsic Data Quality: Four Checks Before Any Insight", kind: "page",
+    title: "Forecastle: Profile a Table in Ten Minutes", kind: "page",
     blurb: "Gauthier Vasseur, captain, in the Forecastle.",
     page: "ta-corner.html#ch02-intrinsic-data-quality-four-chec",
   },
