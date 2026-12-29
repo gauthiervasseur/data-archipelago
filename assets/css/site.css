@@ -214,6 +214,7 @@ ul.ticks li::before {
 .note .table-note { font-size: .85rem; color: var(--grey); }
 .note ol { padding-left: 1.4em; margin: 0 0 1em; }
 .note ol li { margin-bottom: .4em; }
+.note blockquote { margin: 0 0 1em; padding: 12px 16px; background: var(--cream); border-left: 4px solid var(--orange); border-radius: 0 var(--radius) var(--radius) 0; }
 @media (max-width: 560px) { .note th, .note td { padding: 8px 7px; } .note table { font-size: .8rem; } .note .num span { display: block; } .note thead .num { white-space: normal; } }
 
 .placeholder-flag {

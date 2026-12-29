@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=2f6c7772">
+<link rel="stylesheet" href="assets/css/site.css?v=69d67b88">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<script src="assets/js/site.js?v=2f6c7772" defer></script>
+<script src="assets/js/site.js?v=69d67b88" defer></script>
 </head>
 <body>
 
@@ -175,14 +175,20 @@
     <article class="note" id="ch02-intrinsic-data-quality-four-chec">
       <div class="icon"><img src="assets/img/research.svg" alt=""></div>
       <div class="body">
-        <div class="meta"><span class="pill">Chapter 2 · Follow the North Star</span><span class="pill grey">Go further</span></div>
-        <h3>Intrinsic Data Quality: Four Checks Before Any Insight</h3>
-        <p>Before we ask whether data answers our question, we can check whether it holds up on its own. That is intrinsic quality, and it comes down to four checks.</p>
-        <p><em>Type.</em> Each field holds the kind of value it claims: numbers as numbers, dates as dates, text as text. A revenue column stored as text sorts 100 before 9 and refuses to add up.</p>
-        <p><em>Format.</em> The same kind of value is written the same way everywhere: one date convention, one decimal separator, one unit, one currency. Mix 03/04 and 04/03 in one column, and March silently becomes April.</p>
-        <p><em>Values.</em> Each value is plausible and complete: within its expected range, taken from the agreed list when there is one, and present when it is required. Negative quantities, 140-year-old customers, empty IDs and duplicate rows are the usual suspects.</p>
-        <p><em>Master data.</em> The shared reference lists (customers, products, suppliers, accounts, sites) exist once, with one key each. When the same customer is spelled three ways in three systems, every join and every total goes wrong, and no dashboard can fix it downstream.</p>
-        <p>None of these checks needs heavy tools. A quick profile of each column (types, distinct values, minimum and maximum, blanks) shows where to look, and a language model can write that profiling code for us. Then fix each problem once: at the source when we can, otherwise in one shared preparation step that every report reuses, and tell the source's owner.</p>
+        <div class="meta"><span class="pill">Chapter 2 · Follow the North Star</span><span class="pill grey">Try it</span></div>
+        <h3>Profile a Table in Ten Minutes</h3>
+        <p>Section 6.4 of the book explains what can go wrong in a metric, an attribute or a key. Here is how to find it. Take a table you use every month, and a timer.</p>
+        <ol>
+          <li><strong>Size it (1 minute).</strong> Count the rows and the columns. Is that what you expected? A round number of rows often means that the export was cut.</li>
+          <li><strong>Give each column a role (2 minutes).</strong> Metric, attribute or key. Leave out the columns you will never use: there is no point in checking them.</li>
+          <li><strong>Test the keys (2 minutes).</strong> Count them, then count the distinct ones. If the two numbers differ, look at the duplicates. Then compare their lengths: a key that is suddenly shorter has often lost its leading zeros.</li>
+          <li><strong>Read the attributes (2 minutes).</strong> List the distinct values of each one, with how often each appears. The rare ones at the bottom are usually the typos.</li>
+          <li><strong>Challenge the metrics (2 minutes).</strong> Look at the lowest, the highest and the total. Can you explain the extremes?</li>
+          <li><strong>Write it down (1 minute).</strong> Three lines: what is safe to use, what to fix and whom to tell.</li>
+        </ol>
+        <p><em>Let a language model write the code.</em> Give it the names of your columns, not your data:</p>
+        <blockquote>Here are the columns of my table and the role of each one: [list]. Write a Python script that counts the rows, the blanks in each column, and the total and distinct keys. List the distinct values of each attribute with their frequency, and give the minimum, maximum and total of each metric. Don't change the data.</blockquote>
+        <p>Keep the script. Next month, the ten minutes become ten seconds.</p>
         <p class="byline">Gauthier Vasseur, captain</p>
       </div>
     </article>
