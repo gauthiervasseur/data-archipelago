@@ -201,6 +201,20 @@ ul.ticks li::before {
 .note .byline { font-size: .88rem; color: var(--grey); margin: 0; }
 .note .body p:last-of-type { margin-bottom: .6em; }
 @media (max-width: 560px) { .note { grid-template-columns: 1fr; } }
+/* Tables inside a note (first used by the token tax worked example) */
+.note .body { min-width: 0; }
+.table-scroll { overflow-x: auto; margin: 1em 0 .6em; border: 1px solid var(--wave); border-radius: var(--radius); }
+.note table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.note th, .note td { padding: 9px 14px; text-align: left; border-bottom: 1px solid var(--wave); }
+.note thead th { background: var(--navy); color: var(--white); font-weight: 700; }
+.note tr.group th { background: var(--sky); font-weight: 700; }
+.note tr.best td { background: var(--cream); font-weight: 700; }
+.note tbody tr:last-child td { border-bottom: 0; }
+.note .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.note .table-note { font-size: .85rem; color: var(--grey); }
+.note ol { padding-left: 1.4em; margin: 0 0 1em; }
+.note ol li { margin-bottom: .4em; }
+@media (max-width: 560px) { .note th, .note td { padding: 8px 7px; } .note table { font-size: .8rem; } .note .num span { display: block; } .note thead .num { white-space: normal; } }
 
 .placeholder-flag {
   background: var(--pale-o); border: 1px dashed var(--orange); color: var(--orange-d);

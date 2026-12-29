@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=fa8b501b">
+<link rel="stylesheet" href="assets/css/site.css?v=2f6c7772">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<script src="assets/js/site.js?v=fa8b501b" defer></script>
+<script src="assets/js/site.js?v=2f6c7772" defer></script>
 </head>
 <body>
 
@@ -136,7 +136,7 @@
       <li><a href="#ch02">2 · North Star</a></li>
       <li><a href="#ch03">3 · Bolder questions</a></li>
       <li><a href="#ch04-when-a-generous-expert-speaks-st">4 · Swap the</a></li>
-      <li><a href="#ch06">6 · FAIR</a></li>
+      <li><a href="#ch06-the-token-tax-what-ten-questions">6 · FAIR</a></li>
       <li><a href="#ch05">8 · TACTICAL</a></li>
       <li><a href="#ch06-when-sources-don-t-match-normali">9 · Physiognomy of</a></li>
       <li><a href="#ch10">10 · D / P dial</a></li>
@@ -209,13 +209,40 @@
       </div>
     </article>
 
-    <article class="note" id="ch06">
-      <div class="icon"><img src="assets/img/case-study.svg" alt=""></div>
+    <article class="note" id="ch06-the-token-tax-what-ten-questions">
+      <div class="icon"><img src="assets/img/research.svg" alt=""></div>
       <div class="body">
-        <div class="meta"><span class="pill">Chapter 6 · Inject Fluid Data</span><span class="pill grey">Try it</span></div>
-        <h3>[Title of the snippet]</h3>
-        <p>[A before / after: the same small dataset as an unFAIR spreadsheet and as a FAIR CSV with a Markdown readme.]</p>
-        <p class="byline">[TA name], teaching assistant</p>
+        <div class="meta"><span class="pill">Chapter 6 · Inject Fluid Data</span><span class="pill grey">Worked example</span></div>
+        <h3>The Token Tax: What Ten Questions Really Cost</h3>
+        <p>A language model charges for everything it reads, and a chat reads the file again with every question. So what do ten questions about one file cost? We ran the numbers on a 100-page report and on a table of 100,000 rows.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Cost of ten questions, by format">
+        <table>
+          <thead><tr><th scope="col">Ten questions about...</th><th scope="col" class="num">Tokens loaded</th><th scope="col" class="num">Cost</th></tr></thead>
+          <tbody>
+            <tr class="group"><th scope="rowgroup" colspan="3">The 100-page report</th></tr>
+            <tr class="best"><td>In Markdown, one section at a time</td><td class="num">1,777 <span>per question</span></td><td class="num">$0.05</td></tr>
+            <tr><td>In Markdown, read whole</td><td class="num">75,503</td><td class="num">$1.54</td></tr>
+            <tr><td>In Word, sent as PDF pages</td><td class="num">237,911</td><td class="num">$4.79</td></tr>
+            <tr><td>In Word, raw file contents</td><td class="num">571,408</td><td class="num">$11.46</td></tr>
+            <tr class="group"><th scope="rowgroup" colspan="3">The table of 100,000 rows, read by code the model writes</th></tr>
+            <tr class="best"><td>In CSV</td><td class="num">351</td><td class="num">$0.04</td></tr>
+            <tr><td>In a spreadsheet filled in by 12 people</td><td class="num">12,512</td><td class="num">$0.30</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="table-note">Without caching, at the list prices of Claude Sonnet 5.6 on December 29, 2026. Caching, which lets the model reuse what it has already read, cuts the three heaviest bills by about 80%.</p>
+        <p><em>Structure saves more than the format.</em> Read whole, the report costs the same in Markdown and in Word, once the text is extracted. The saving comes from the headings: when they are marked, the model reads the outline, then the one section it needs. When they are only bold text, it has to read everything: about 53,000 tokens per question instead of 1,800.</p>
+        <p><em>Real Office files are mostly packaging.</em> In 51 real PowerPoint decks, the raw contents held 87 times more tokens than the readable text. In 30 real Word documents, 45 times. The rest is layout, fonts and styles.</p>
+        <p><em>Five ways to pay less:</em></p>
+        <ol>
+          <li><strong>Mark every heading and title</strong>, so the model can go straight to one section or slide.</li>
+          <li><strong>Convert Office files to text</strong> before a model sees them.</li>
+          <li><strong>Send page images only when the content is in a picture</strong>, not for the whole file.</li>
+          <li><strong>For tables, use CSV and only the columns you need.</strong> Above a few thousand rows, let the model write code.</li>
+          <li><strong>Cache any file that stays in the conversation.</strong></li>
+        </ol>
+        <p><em>How we measured.</em> The report, the table and the spreadsheets are simulated, with habits observed in real files. The 51 decks and 30 documents are real, from public GitHub repositories, and the multiples are medians. Tokens were counted with OpenAI's o200k tokenizer: other models will count differently, so trust the ratios more than the exact figures. The spreadsheet row assumes that the cleaning code works the first time, which is optimistic.</p>
+        <p class="byline">Gauthier Vasseur, captain</p>
       </div>
     </article>
 
