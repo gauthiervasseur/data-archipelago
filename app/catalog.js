@@ -200,4 +200,10 @@ window.DA_RESOURCES = [
     blurb: "Gauthier Vasseur, captain, in the Forecastle.",
     page: "ta-corner.html#ch06-when-sources-don-t-match-normali",
   },
+  {
+    id: "c06-fc-the-token-tax", code: "0602", part: "II", where: "Chapter 6 · Inject Fluid Data",
+    title: "Forecastle: The Token Tax: What Ten Questions Really Cost", kind: "page",
+    blurb: "Gauthier Vasseur, captain, in the Forecastle.",
+    page: "ta-corner.html#ch06-the-token-tax-what-ten-questions",
+  },
 ];
