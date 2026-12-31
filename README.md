@@ -18,7 +18,7 @@ The companion app's source lives in the book repo (`companion-app/`); `app/` her
 Each note has an anchor, so a companion catalog entry with `page: "ta-corner.html#ch03"` opens exactly one note:
 
 - `https://<site>/ta-corner.html#ch03` (TA note for chapter 3)
-- `https://<site>/navigators-lounge.html#game-changers` (lounge, Part IV)
+- `https://<site>/navigators-lounge.html#loop` (lounge, Part III)
 
 To add a note, copy an `<article class="note" id="...">` block, give it a new unique `id`, and add a catalog entry pointing to `page.html#that-id`. Never rename an `id` once its barcode is printed.
 
