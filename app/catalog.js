@@ -147,7 +147,7 @@ window.DA_RESOURCES = [
     page: "soundings.html#model-degradation",
   },
   {
-    id: "c08-sv-dial", code: "0801", part: "III", where: "Chapter 11 · Balance Your Sovereignty",
+    id: "c08-sv-dial", code: "0801", part: "II", where: "Chapter 7 · The two new dimensions to assess our ARSENAL",
     title: "The S / V dial", kind: "figure",
     blurb: "The sovereignty / vassalage dial: who can switch each step off.",
     figure: "figures/sv-dial.svg",
