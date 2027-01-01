@@ -63,7 +63,7 @@
   <div class="wrap">
     <span class="kicker">A first look</span>
     <h1>Inside the Book</h1>
-    <p class="lede">Leaf through a selection of 12 pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
+    <p class="lede">Leaf through a selection of 14 pages as they will be printed: the contents, the Prologue, and Part I, <em>Bearings</em>. These are working pages from the manuscript: the text and the layout will still be polished before print.</p>
   </div>
 </section>
 
@@ -71,11 +71,11 @@
   <div class="wrap">
     <ul class="chapter-index" id="chips">
         <li><a href="#s1" data-go="0">Contents</a></li>
-        <li><a href="#s2" data-go="1">Prologue</a></li>
-        <li><a href="#s3" data-go="2">Part I</a></li>
-        <li><a href="#s4" data-go="3">Chapter 1</a></li>
-        <li><a href="#s5" data-go="4">Chapter 2</a></li>
-        <li><a href="#s6" data-go="5">Chapter 3</a></li>
+        <li><a href="#s3" data-go="2">Prologue</a></li>
+        <li><a href="#s4" data-go="3">Part I</a></li>
+        <li><a href="#s5" data-go="4">Chapter 1</a></li>
+        <li><a href="#s6" data-go="5">Chapter 2</a></li>
+        <li><a href="#s7" data-go="6">Chapter 3</a></li>
     </ul>
     <div class="spread" id="spread">
       <div class="leaf l" id="left"><img alt="" id="limg"></div>
@@ -88,7 +88,7 @@
       <span class="where" id="where" aria-live="polite"></span>
       <button type="button" id="next" aria-label="Next pages">Next ›</button>
     </div>
-    <div class="controls"><input type="range" id="slider" min="1" max="7" value="1" aria-label="Go to spread"></div>
+    <div class="controls"><input type="range" id="slider" min="1" max="8" value="1" aria-label="Go to spread"></div>
     <p class="hint">Use the arrow keys, click the edge of a page, or swipe on a phone.</p>
   </div>
 </section>
@@ -125,7 +125,7 @@
 
 <script>
 {
-  const SPREADS = [[null, 1], [4, 5], [12, 13], [16, 17], [null, 29], [40, 41], [42, 43]];          // [left page, right page]; null = no page on that side
+  const SPREADS = [[null, 1], [2, 3], [4, 5], [12, 13], [16, 17], [null, 29], [40, 41], [42, 43]];          // [left page, right page]; null = no page on that side
   const src = n => `assets/inside/page-${String(n).padStart(2, "0")}.webp`;
   const $ = id => document.getElementById(id);
   const phone = () => matchMedia("(max-width: 700px)").matches;
